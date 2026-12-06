@@ -3,6 +3,11 @@
 What the CopilotKit Angular + AG2 docs changed under this repo.
 Only pages that actually moved are recorded — a sync that finds everything unchanged writes nothing here at all.
 
+## 2026-12-06 (webmcp, generative-ui/a2ui)
+
+- generative-ui/a2ui: LOW prose (+1 / -1)
+- webmcp: HIGH code, structure (+119 / -28)
+
 ## 2026-11-18
 
 - custom-look-and-feel/slots: NEW new (+68 / -0)

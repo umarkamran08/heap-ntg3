@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T11:44:30.732Z",
+  "checkedAt": "2026-12-06T19:38:57.246Z",
   "root": "angular/google-antigravity",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -51,7 +51,13 @@
       "url": "https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/a2ui",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "generative-ui/mcp-apps",
@@ -170,7 +176,14 @@
       "url": "https://docs.copilotkit.ai/angular/google-antigravity/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 119,
+      "removed": 28
     }
   ],
   "sidebar": {
@@ -186,5 +199,16 @@
       "how": "linked from /angular/google-antigravity/multi-agent/subagents"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+119 / -28)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

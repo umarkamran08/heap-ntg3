@@ -77,16 +77,6 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
-   "url": "/angular/google-antigravity/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/angular/google-antigravity/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
-  },
-  {
    "url": "/angular/google-antigravity/generative-ui/tool-based",
    "name": "Components as Tools",
    "group": "Generative UI > Controlled"
@@ -95,6 +85,16 @@
    "url": "/angular/google-antigravity/generative-ui/tool-rendering",
    "name": "Tool Call Rendering",
    "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/angular/google-antigravity/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/angular/google-antigravity/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
   },
   {
    "url": "/angular/google-antigravity/generative-ui/a2ui",

@@ -22,10 +22,10 @@
   "/angular/google-antigravity/voice": [
    "/angular/google-antigravity/voice"
   ],
-  "/angular/google-antigravity/prebuilt-components/copilot-threads-drawer": [],
-  "/angular/google-antigravity/headless-threads": [],
   "/angular/google-antigravity/generative-ui/tool-based": [],
   "/angular/google-antigravity/generative-ui/tool-rendering": [],
+  "/angular/google-antigravity/prebuilt-components/copilot-threads-drawer": [],
+  "/angular/google-antigravity/headless-threads": [],
   "/angular/google-antigravity/generative-ui/a2ui": [],
   "/angular/google-antigravity/generative-ui/mcp-apps": [],
   "/angular/google-antigravity/generative-ui/open-generative-ui": [],
@@ -37,20 +37,20 @@
   "/angular/google-antigravity/inspector": [
    "/angular/google-antigravity/troubleshooting/event-inspector"
   ],
-  "/angular/google-antigravity/telemetry": [],
+  "/angular/google-antigravity/generative-ui": [],
   "/angular/google-antigravity/auth": [
    "/angular/google-antigravity/backend/copilot-runtime",
    "/angular/google-antigravity/backend/runtime-endpoints",
    "/angular/google-antigravity/runtime-server-adapter"
   ],
-  "/angular/google-antigravity/runtime-server-adapter": [
-   "/angular/google-antigravity/intelligence/quickstart"
-  ],
+  "/angular/google-antigravity/build-with-agents": [],
+  "/angular/google-antigravity/community-frameworks": [],
   "/angular/google-antigravity/vs-code-extension": [
    "/angular/google-antigravity/troubleshooting/event-inspector"
   ],
-  "/angular/google-antigravity/build-with-agents": [],
-  "/angular/google-antigravity/community-frameworks": [],
-  "/angular/google-antigravity/generative-ui": []
+  "/angular/google-antigravity/telemetry": [],
+  "/angular/google-antigravity/runtime-server-adapter": [
+   "/angular/google-antigravity/intelligence/quickstart"
+  ]
  }
 }
