@@ -133,10 +133,11 @@ export const runSharedStateAction: PageActionHandler = async (page, config, _roo
   await glideTo(page, workspace, 1500);
   const msgCount = await sendPrompt(page, 'What is the priority set to right now?', { timeoutMs: 15000 });
   await settle(page, msgCount, ctx);
-  const reply = (await page.locator('copilot-chat-assistant-message').last().innerText().catch(() => '')) || '';
+  // HARNESS: short waits when no reply exists (the default 30 s waits left 60 s of dead video, v2 voice sync)
+  const reply = (await page.locator('copilot-chat-assistant-message').last().innerText({ timeout: 2000 }).catch(() => '')) || '';
   const sawPriority = /\bhigh\b/i.test(reply);
   if (!sawPriority) mark('error');
-  await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+  if (await page.locator('copilot-chat-assistant-message').count()) await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
   await writeFinding(page, config.id, config);
   if (!sawPriority) {
     ctx.fail(`The agent never saw the priority the app wrote with agent.setState: "${reply.slice(0, 160)}" (FINDINGS.md #4).`);
@@ -218,7 +219,7 @@ export const runInspectorAction: PageActionHandler = async (page, config, _root,
 
 /** Text of the last assistant message, optionally inside a scope selector (shared by the pages below). */
 const lastReply = async (page: Page, scope?: string) =>
-  ((await page.locator(scope ? scope + ' copilot-chat-assistant-message' : 'copilot-chat-assistant-message').last().innerText().catch(() => '')) || '').trim();
+  ((await page.locator(scope ? scope + ' copilot-chat-assistant-message' : 'copilot-chat-assistant-message').last().innerText({ timeout: 2000 }).catch(() => '')) || '').trim(); // HARNESS: no 30 s wait when no reply exists
 
 /** Frontend Tools: change_background must change the gradient behind the chat. */
 export const runFrontendToolsAction: PageActionHandler = async (page, config, _root, ctx) => {
@@ -618,7 +619,7 @@ export const runAgentReadonlyAction: PageActionHandler = async (page, config, _r
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   await settle(page, msgCount, ctx);
   const reply = await lastReply(page);
-  await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+  if (await page.locator('copilot-chat-assistant-message').count()) await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500); // HARNESS: skip when no reply
   const ok = /ada/i.test(reply) && /london/i.test(reply);
   if (ok && !/record-42/i.test(reply)) ctx.warn(`Reply did not name the selected record: "${reply.slice(0, 160)}"`);
   await finish(page, config, ctx, ok ? undefined : `The agent never saw the app context (Ada, Europe/London): "${reply.slice(0, 160)}"`);

@@ -30,6 +30,10 @@
    "text": "I'm asking for a few filter buttons, so, umm, a little sandboxed UI should stream right into the chat."
   },
   {
+   "at": "+",
+   "text": "And clicking one should, umm, set the filter."
+  },
+  {
    "at": "sent",
    "text": "Ok, it's generating."
   },
