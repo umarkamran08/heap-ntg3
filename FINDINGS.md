@@ -1,6 +1,6 @@
 # Findings: Antigravity-Angular (Google Antigravity Python agent + CopilotKit Angular)
 Open doc defects only. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
-Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.89.0, `@copilotkit/core` 1.89.0, `@ag-ui/client` 1.0.5 (1.0.2 nested under `@copilotkit/angular`), `@angular/core` 22.1.4, agent: `ag-ui-antigravity` 0.2.1, `google-antigravity` 0.1.24, `fastapi` 0.165.0 on Python 3.13 (uv); Node 26.7.0, npm 11, Windows 11 Pro. Docs: https://docs.copilotkit.ai/angular/google-antigravity (snapshot 2026-11-18)
+Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/core` 1.91.0 (npm latest, CI 2026-12-07), `@ag-ui/client` 1.0.5 (1.0.2 nested under `@copilotkit/angular`), `@angular/core` 22.1.4, agent: `ag-ui-antigravity` 0.2.1, `google-antigravity` 0.1.24, `fastapi` 0.165.0 on Python 3.13 (uv); Node 26.7.0, npm 11, Windows 11 Pro. Docs: https://docs.copilotkit.ai/angular/google-antigravity (snapshot 2026-11-18)
 
 ## Dev blockers (seen with `ng serve` and normal use of the page)
 
@@ -14,7 +14,7 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.89.0, `@copilotkit/c
 **#14 With today's packages the page's `runAgent({ agent })` line fails to compile.**
 - **Doc:** `await this.copilotKit.core.runAgent({ agent });`
 - **Error:** `ng serve`: `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries`.
-- **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.89.0 (what the reader gets through angular's `^1.79.1` range from the quickstart's unversioned install) uses 1.0.5, so two `AbstractAgent` types meet on this line.
+- **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.91.0 (what the reader gets through angular's `^1.79.1` range from the quickstart's unversioned install) uses 1.0.5, so two `AbstractAgent` types meet on this line.
 - **Confirmed by harness:** a HARNESS cast (`agent: agent as any`) on that line lets the app compile; the chat then works.
 
 ### [Open Generative UI](https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/open-generative-ui)
@@ -23,14 +23,14 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.89.0, `@copilotkit/c
 - **Result:** no sandbox iframe ever appears; the agent replies "Generated an interactive dashboard filter UI above with All, Open, and Closed buttons" but only text shows (CI probe r44718166560, 2/2, with the page's `openGenerativeUI` config applied at the root). The runtime's `openGenerativeUI` option, which turns the middleware on, is never shown or linked.
 
 ### [Shared State](https://docs.copilotkit.ai/angular/google-antigravity/shared-state)
-**#9 The agent never sees state written with `agent.setState`.**
+**#9 After `agent.setState`, asking the agent for the priority gets no reply: the run fails.**
 - **Doc:** "Click **Mark high priority**, then ask the agent for the current priority. It answers \"high\"."
-- **Result:** the panel shows `Priority: high`, but the agent never answers: the run ends with no reply (CI probes r44726393184, r44727685884: 4/4). Some runs end in a backend `RUN_ERROR` ("Model produced invalid output"), others end with no error at all (CI r45348818777: POST 200, no reply). Earlier runs answered "I can't determine the current priority". The Antigravity agent only reads app state with `experimental_app_state=True` plus a prompt telling it to call `get_shared_state`; the Angular page never shows either.
+- **Result:** the panel shows `Priority: high`, but the agent never answers: the run ends with no reply (CI probes r44726393184, r44727685884: 4/4). Some runs end in a backend `RUN_ERROR` ("Model produced invalid output"), others end with no error at all (CI r45348818777: POST 200, no reply). Earlier runs answered "I can't determine the current priority". CI 2026-12-07 (r47790635626): the run fails about 2s in with `AntigravityExecutionError: Model produced invalid output. ("model output error: encountered an improper format stop reason…")`, no reply. The page shows no backend at all; the Antigravity agent only reads app state with `experimental_app_state=True` plus a prompt telling it to call `get_shared_state`, which the Angular page never shows, but that this missing piece causes the run error is not proven.
 
 ### [Agent Read-Only Context](https://docs.copilotkit.ai/angular/google-antigravity/shared-state/agent-readonly)
-**#10 `connectAgentContext` values never reach the Antigravity agent.**
+**#10 With `connectAgentContext` values set, asking the agent about them gets no reply: the run fails.**
 - **Doc:** `connectAgentContext(() => ({ … }))`, sending "values such as the signed-in user's name … timezone".
-- **Result:** after "Use London time", asked for the name, timezone and selected record, the agent never answers: the run ends with no reply (CI probes r44726393184, r44727685884: 4/4); the backend error varies by run, sometimes none. Earlier runs answered without Ada, Europe/London or record-42. The agent needs `experimental_app_context=True` plus an instruction to call `get_app_context`; neither is shown.
+- **Result:** after "Use London time", asked for the name, timezone and selected record, the agent never answers: the run ends with no reply (CI probes r44726393184, r44727685884: 4/4); the backend error varies by run, sometimes none. Earlier runs answered without Ada, Europe/London or record-42. CI 2026-12-07 (r47790635626): the run fails about 2s in with `AntigravityExecutionError: Model produced invalid output. ("model output error: encountered an improper format stop reason…")`, no reply. The agent reads app context only with `experimental_app_context=True` plus an instruction to call `get_app_context`; neither is shown, but that this missing piece causes the run error is not proven.
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/angular/google-antigravity/human-in-the-loop/useInterrupt)
 **#11 No Antigravity backend that pauses is shown or linked.**
@@ -65,7 +65,7 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.89.0, `@copilotkit/c
 - Authentication: `readSessionToken()` and `verifySession()` are never defined.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
 - Sub-agents: the file is called `subagents.py` in one place and `src/agents/subagents.py` in another.
-- Sub-agents: links to `/angular/google-antigravity/shared-state/streaming`, which is a 404.
+- Sub-agents: links to `/angular/google-antigravity/shared-state/streaming`, which redirects to Shared State (the streaming page is gone).
 - Pausing the Agent for Input: the panel reads `event.value.title` / `.choices`, but `injectInterrupt` hands it the whole AG-UI interrupt (fields under `metadata`; the runtime drops top-level extras), so only Cancel shows.
 - "Next steps" links drop `/google-antigravity` (e.g. `/angular/prebuilt-components`).
 

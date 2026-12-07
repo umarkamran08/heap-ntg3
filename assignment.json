@@ -5,8 +5,8 @@
  "docBase": "https://docs.copilotkit.ai/angular/google-antigravity/",
  "versions": {
   "@copilotkit/angular": "0.6.0",
-  "@copilotkit/runtime": "1.89.0",
-  "@copilotkit/core": "1.89.0"
+  "@copilotkit/runtime": "1.91.0",
+  "@copilotkit/core": "1.91.0"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -109,9 +109,9 @@
     {
      "text": "Not Working",
      "clip": "ANTIGRAVITY-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/1623fcec96784a12b7b76334f40e3b0a",
+     "loom": "https://www.loom.com/share/20d731ce3f714199b09c251023b3ef76",
      "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -157,9 +157,9 @@
     {
      "text": "Prebuilt Components - Angular",
      "clip": "ANTIGRAVITY-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/8a9bc8e1776b45f89d353f6904fa0ea4",
+     "loom": "https://www.loom.com/share/5d9e2b1725fc49a08d7887aeaee96637",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -184,9 +184,9 @@
     {
      "text": "Multimodal Attachments - Angular",
      "clip": "ANTIGRAVITY-angular-03-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/44433a0aaeef4b71a2e6b095c38eb939",
+     "loom": "https://www.loom.com/share/b8fb7f0f14b5472bb84ee5e251a023c6",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -211,8 +211,8 @@
     {
      "text": "Voice - JS",
      "clip": "ANTIGRAVITY-angular-04-Voice",
-     "loom": "https://www.loom.com/share/9a5874e2aa09481ebe6ff26838e5e685",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/977865d32e0b4df7bf6b21fe91d7a879",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -237,9 +237,9 @@
     {
      "text": "CSS Customization - Angular",
      "clip": "ANTIGRAVITY-angular-05-ClfCss",
-     "loom": "https://www.loom.com/share/e93d229b5bb84ec4abe0826501c612f9",
+     "loom": "https://www.loom.com/share/b24e7b3376b74965abe4a8e606612cfe",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -264,9 +264,9 @@
     {
      "text": "Slots (Subcomponents) - Angular",
      "clip": "ANTIGRAVITY-angular-06-ClfSlots",
-     "loom": "https://www.loom.com/share/a8f3bedd8e22458d80d9928f00f1194f",
+     "loom": "https://www.loom.com/share/579cecd492404d03b4ebe2dbf82c9e1e",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -295,9 +295,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/30f9138127a04b7b90621b387e2ba927",
+     "loom": "https://www.loom.com/share/3ec3430827a94e99bb42bb4d6a7bcb03",
      "narration": "narration/scripts/ANTIGRAVITY-angular-07-ClfHeadlessUi.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -310,13 +310,13 @@
     "evidence": [
      {
       "text": "await this.copilotKit.core.runAgent({ agent });",
-      "caption": "ng serve fails TS2739 on this line with today packages: @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.89.0 uses 1.0.5 (FINDINGS.md #14)"
+      "caption": "ng serve fails TS2739 on this line with today packages: @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.91.0 uses 1.0.5 (FINDINGS.md #14)"
      }
     ],
     "note": [
      "page says call copilotKit.core.runAgent with the agent and the headless chat sends ur message",
      "with todays install ng serve wont even compile,ts2739 type abstractagent is missing _threadId maxEnforcedEntries",
-     "angular 0.6.0 pins ag-ui client 1.0.2 exact but core 1.89 uses 1.0.5,so u get two copies of abstractagent",
+     "angular 0.6.0 pins ag-ui client 1.0.2 exact but core 1.91 uses 1.0.5,so u get two copies of abstractagent",
      "the runAgent line straight from the page is what breaks,i had to cast it to get the rest of the app building"
     ]
    }
@@ -339,8 +339,8 @@
     {
      "text": "Threads Drawer - JS",
      "clip": "ANTIGRAVITY-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/b644eff5c4514e6aba10f69bc8c0a10c",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/16b2a6fed0a147aeb3a0fc0c3f0a4d10",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -367,8 +367,8 @@
     {
      "text": "Headless Threads - JS",
      "clip": "ANTIGRAVITY-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/416602fa64034c2cab9d5b1e017f95cb",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/7232536c0d924535965d3b8b430da133",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -393,9 +393,9 @@
     {
      "text": "Frontend Tools - Angular",
      "clip": "ANTIGRAVITY-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/4ee176117c084364a7c1362577dea94c",
+     "loom": "https://www.loom.com/share/f824461312a54cfbb75e214ac88c028d",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -420,9 +420,9 @@
     {
      "text": "Components as Tools - Angular",
      "clip": "ANTIGRAVITY-angular-11-GenUiToolBased",
-     "loom": "https://www.loom.com/share/5c44d433eb0442c7a02a20947c1b251a",
+     "loom": "https://www.loom.com/share/2279ec8530324aaca7a8baac6c9a7838",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -449,8 +449,8 @@
     {
      "text": "Tool Call Rendering - JS",
      "clip": "ANTIGRAVITY-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/3bece493db6647c4a7b5b963dda722e2",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/7776655e94e14a86b333339c32f0a9d6",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -475,8 +475,8 @@
     {
      "text": "A2UI - JS",
      "clip": "ANTIGRAVITY-angular-13-A2ui",
-     "loom": "https://www.loom.com/share/3443eda7333445c096ad0393ff039ca1",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/0c3e1975f93343b98872938dc805e2c4",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -501,8 +501,8 @@
     {
      "text": "MCP Apps - JS",
      "clip": "ANTIGRAVITY-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/bcb6939d7ca646e29d5db756faa97d98",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/9ce8584207934cb88ba5e50b9e4287e7",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -531,9 +531,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/640b507dafa743b6aa43474460540d36",
+     "loom": "https://www.loom.com/share/5cd7d5190b174ca7ac5f7db1b1f35493",
      "narration": "narration/scripts/ANTIGRAVITY-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -570,16 +570,16 @@
     9
    ],
    "notes": [
-    "Issue: after agent.setState the agent never answers; the run errors out with no reply."
+    "Issue: after agent.setState the run fails ('Model produced invalid output … improper format stop reason'), no reply."
    ],
    "block": null,
    "links": [
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/d119def3715a462382c0013efef17bfa",
+     "loom": "https://www.loom.com/share/7fa8fbf85e884941859ce7ca30e1fc50",
      "narration": "narration/scripts/ANTIGRAVITY-angular-16-SharedState.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -592,14 +592,14 @@
     "evidence": [
      {
       "text": "then ask the agent for the current priority",
-      "caption": "Agent never sees agent.setState state: Antigravity needs experimental_app_state=True + a get_shared_state prompt, never shown"
+      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'; the page never shows experimental_app_state=True + a get_shared_state prompt (not proven to be the cause)"
      }
     ],
     "note": [
      "page says click mark high priority then ask the agent and it answers high",
-     "panel shows priority high but the agent never answers,the run just errors out with no reply",
-     "page never shows how the antigravity agent gets the state",
-     "antigravity needs experimental_app_state true plus a prompt to call get_shared_state,angular page never shows that"
+     "panel shows priority high but the run fails,model produced invalid output improper format stop reason,no reply",
+     "page shows no backend at all,never says how the antigravity agent gets the state",
+     "antigravity reads state only with experimental_app_state true plus a get_shared_state prompt,not shown,but not proven thats what breaks the run"
     ]
    }
   },
@@ -616,16 +616,16 @@
     10
    ],
    "notes": [
-    "Issue: with connectAgentContext values set the agent never answers; no reply."
+    "Issue: with connectAgentContext values set the run fails ('Model produced invalid output … improper format stop reason'), no reply."
    ],
    "block": null,
    "links": [
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
-     "loom": "https://www.loom.com/share/376e41e8f9064edda50e4b88251d775e",
+     "loom": "https://www.loom.com/share/6a97586425414c9fb76ee3c4888e7c81",
      "narration": "narration/scripts/ANTIGRAVITY-angular-17-AgentReadonly.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -638,14 +638,14 @@
     "evidence": [
      {
       "text": "connectAgentContext(() => ({",
-      "caption": "Values never reach the agent: needs experimental_app_context=True + a get_app_context instruction, never shown"
+      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'; the page never shows experimental_app_context=True + a get_app_context instruction (not proven to be the cause)"
      }
     ],
     "note": [
      "page says connectAgentContext sends app values like name and timezone to the agent",
-     "clicked use london time and asked,the agent never answers,no reply at all",
-     "values never reach the agent",
-     "antigravity needs experimental_app_context true and an instruction to call get_app_context,never shown on the page"
+     "clicked use london time and asked,the run fails,model produced invalid output improper format stop reason,no reply",
+     "page shows no backend at all",
+     "antigravity reads context only with experimental_app_context true plus a get_app_context instruction,not shown,but not proven thats what breaks the run"
     ]
    }
   },
@@ -665,9 +665,9 @@
     {
      "text": "HITL Overview - Angular",
      "clip": "ANTIGRAVITY-angular-18-HitlOverview",
-     "loom": "https://www.loom.com/share/9b4573755760466dbb121b6be5570a50",
+     "loom": "https://www.loom.com/share/d876199211024957881d1eab4714b5b5",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -696,9 +696,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/8edd180c0a4c43ae86291850c60d7909",
+     "loom": "https://www.loom.com/share/9f8cbf4b36a849c1960f5035a24fd5cc",
      "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -745,9 +745,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/e19face71d624d87b5d6c83c9124e8e9",
+     "loom": "https://www.loom.com/share/cbbb6d11c62641dc855d17cf5ed8f09b",
      "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "review": {
@@ -786,9 +786,9 @@
     {
      "text": "WebMCP - Angular",
      "clip": "ANTIGRAVITY-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/12f183f09ab7450ea016d711f6762bbb",
+     "loom": "https://www.loom.com/share/0294f3911f0c43d9a963d8aa3686ebbb",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
@@ -813,8 +813,8 @@
     {
      "text": "Sub-agents - JS",
      "clip": "ANTIGRAVITY-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/aaeb799eed404d989b4ac163ee20b753",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/36baf97e158945d1a40708f9d6c02342",
+     "filmed": "2026-12-06"
     }
    ],
    "review": {
