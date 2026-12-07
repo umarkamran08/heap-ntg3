@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking the agent who I am and what's selected, so it should, umm, answer from that context.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.78,
+ "file": "f3e1be3737ddcdb120449583bef76198.mp3",
+ "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+ "at": "action"
+}

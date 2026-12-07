@@ -226,7 +226,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui',
+    id: 'open-generative-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -242,7 +242,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state',
+    id: 'shared-state', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -254,7 +254,7 @@ export const PAGES = definePages([
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly',
+    id: 'agent-readonly', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',

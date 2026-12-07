@@ -3,15 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So, Open Generative UI for Google Antigravity on Angular, I'm reporting a problem."
+   "text": "So, this is Open Generative UI for Google Antigravity on Angular, and umm, I'm reporting a problem with it."
   },
   {
    "at": "evidence",
-   "text": "It only shows the frontend side that opts into the sandbox."
+   "text": "It only shows the frontend side that opts into the sandbox, uh, the runtime flag that actually turns it on is never shown."
   },
   {
    "at": "ide",
-   "text": "Here's the project, the config from the page."
+   "text": "Ok so here's the project, and this config is, umm, copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "And this is the runtime file next to it."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -19,15 +27,19 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for a few filter buttons."
+   "text": "I'm asking for a few filter buttons, so, umm, a little sandboxed UI should stream right into the chat."
   },
   {
    "at": "sent",
    "text": "Ok, it's generating."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
+  },
+  {
    "at": "result",
-   "text": "Uh, no sandbox, just text."
+   "text": "Uh, no sandbox at all, it just answers in plain text."
   },
   {
    "at": "notepad",

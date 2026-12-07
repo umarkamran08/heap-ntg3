@@ -1,0 +1,9 @@
+{
+ "text": "It says to set the state, then ask the agent for the current priority, and it should answer, uh, but it never does for me.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.334,
+ "file": "17a0bce9ded336f0a1d047acbe172d68.mp3",
+ "clip": "ANTIGRAVITY-angular-16-SharedState",
+ "at": "evidence"
+}
