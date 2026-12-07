@@ -3,23 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Shared State page, Antigravity on Angular, and umm, something's not right with it."
+   "text": "This is the Shared State page, Antigravity on Angular, and something's not right."
   },
   {
    "at": "evidence",
-   "text": "It says to set the state, then ask the agent for the current priority, and it should answer, uh, but it never does for me."
+   "text": "It says to ask the agent for the current priority and it should answer."
   },
   {
    "at": "ide",
-   "text": "So, here's my project, and the page's code is in here as written."
-  },
-  {
-   "at": "+",
-   "text": "The chat component and the agent are, umm, in these other tabs."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "So, my project, page code as written."
   },
   {
    "at": "demo",
@@ -27,23 +19,15 @@
   },
   {
    "at": "action",
-   "text": "I'll set the priority to high, then, umm, ask the agent what it is, and it should read that back."
+   "text": "I'll set the priority to high, then ask the agent what it is."
   },
   {
    "at": "sent",
    "text": "Alright, umm, waiting."
   },
   {
-   "at": "waiting",
-   "text": "Hmm, still nothing."
-  },
-  {
    "at": "result",
    "text": "The panel shows high, but the agent never answers, the run just errors out."
-  },
-  {
-   "at": "server-error",
-   "text": "And the server log shows the run failing, the model gave output it couldn't use."
   },
   {
    "at": "notepad",
