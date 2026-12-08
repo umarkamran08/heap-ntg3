@@ -1,0 +1,9 @@
+{
+ "text": "So basically, you'd have to write your own pausing agent first, and the page doesn't give you one, so the frontend part alone can't work.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.52,
+ "file": "7b2260d98efbd34e3cc6bc13f35518fe.mp3",
+ "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
+ "at": "notepad"
+}

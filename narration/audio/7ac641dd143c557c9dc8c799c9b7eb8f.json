@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the Angular package pins an older AG-UI client than CopilotKit core, so you end up with two copies of the agent type, and the page's own line breaks the build.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.678,
+ "file": "7ac641dd143c557c9dc8c799c9b7eb8f.mp3",
+ "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
+ "at": "notepad"
+}

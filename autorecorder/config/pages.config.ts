@@ -21,7 +21,7 @@ const COMMON = { filePath: 'backend/agents/_common.py', startLine: 58, endLine: 
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'quickstart', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Quickstart (Angular)',
     videoName: 'Quickstart',
     docPath: '',
@@ -113,7 +113,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui',
+    id: 'clf-headless-ui', shape: 'build', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',
@@ -242,7 +242,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state',
+    id: 'shared-state', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -254,7 +254,7 @@ export const PAGES = definePages([
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly',
+    id: 'agent-readonly', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',
@@ -278,7 +278,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'use-interrupt', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     docPath: 'human-in-the-loop/useInterrupt',
@@ -293,7 +293,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'headless-interrupts', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'headless-interrupts', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     docPath: 'human-in-the-loop/headless',

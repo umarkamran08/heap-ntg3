@@ -1,0 +1,9 @@
+{
+ "text": "And this inject interrupt call watches the default agent. Thing is, umm, the default agent never pauses, so this never fires and nothing shows up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.124,
+ "file": "964c6369cb13d05ff3a3eeae494b4ea6.mp3",
+ "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
+ "at": "evidence#2"
+}

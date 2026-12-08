@@ -3,15 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, Agent Read-Only Context, Google Antigravity with Angular, and it's not working."
+   "text": "Ok, Agent Read-Only Context, Google Antigravity with Angular, and umm, it's not working."
   },
   {
    "at": "evidence",
-   "text": "This call is supposed to hand app values like the name and timezone to the agent."
+   "text": "This call is supposed to hand app values like the name and timezone to the agent, uh, so it can answer with them."
   },
   {
    "at": "ide",
-   "text": "Here's the app, with the doc's code in it."
+   "text": "Here's the app, with the doc's code in it, umm, as written."
+  },
+  {
+   "at": "+",
+   "text": "And the selection part is in this other tab."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -19,15 +27,27 @@
   },
   {
    "at": "action",
-   "text": "I'm asking the agent who I am and what's selected."
+   "text": "I'm asking the agent who I am and what's selected, so it should, umm, answer from that context."
+  },
+  {
+   "at": "+",
+   "text": "It should come back with my name, the London timezone, and, uh, the record I've got selected."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a while."
+  },
+  {
    "at": "result",
    "text": "And no reply comes back, nothing at all."
+  },
+  {
+   "at": "server-error",
+   "text": "The server log shows the run failing, the model's output came back in a bad format."
   },
   {
    "at": "notepad",

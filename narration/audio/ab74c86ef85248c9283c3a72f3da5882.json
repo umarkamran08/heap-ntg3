@@ -1,0 +1,9 @@
+{
+ "text": "So the backend part calls build registry right here, but, uh, it's never defined anywhere, and the file has no imports or constants at all. It's just a fragment.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.124,
+ "file": "ab74c86ef85248c9283c3a72f3da5882.mp3",
+ "clip": "ANTIGRAVITY-angular-01-Quickstart",
+ "at": "evidence"
+}

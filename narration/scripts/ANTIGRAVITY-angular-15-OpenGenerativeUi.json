@@ -14,8 +14,8 @@
    "text": "Ok so here's the project, and this config is, umm, copied straight from the page."
   },
   {
-   "at": "+",
-   "text": "And this is the runtime file next to it."
+   "at": "added",
+   "text": "And this runtime file I had to write myself, umm, the Angular quickstart never shows one for Antigravity."
   },
   {
    "at": "versions",

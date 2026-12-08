@@ -17,7 +17,7 @@ import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '.
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { voiceGate } from '../core/voice';
-import { beforeNotepad } from '../core/finding-flow';
+import { beforeNotepad, isFlowV2, showBuildError } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -488,6 +488,8 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, root,
   try {
     if (!src.includes(cast)) ctx.warn('HARNESS cast not found in headless-chat.component.ts');
     writeFileSync(file, src.replace(cast, 'runAgent({ agent })'));
+    // v2 finding flow only (AUTORECORDER §2c): the page's line is back in, the rebuild is the wait.
+    if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
     for (let i = 0; i < 90 && !seen; i++) {
       await sleep(1000);
       seen = existsSync(log) && readFileSync(log, 'utf8').slice(from).includes('TS2739');
@@ -495,8 +497,8 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, root,
     await page.reload().catch(() => null);
     const overlay = await page.locator('vite-error-overlay').first()
       .waitFor({ state: 'attached', timeout: 20000 }).then(() => true).catch(() => false);
-    mark('error', "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'");
-    await sleep(6000);
+    // v2 shape `build` voices the compile error under `build-error`; the old flow marks `error` and holds 6 s (AUTORECORDER §2c).
+    await showBuildError(page, "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'", 6000);
     if (!seen) ctx.warn('TS2739 never appeared in logs/angular-4280.log');
     if (!overlay) ctx.warn('No vite-error-overlay after the reload');
     await writeFinding(page, config.id, config);
@@ -606,7 +608,7 @@ export const runSharedStatePageAction: PageActionHandler = async (page, config, 
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   await settle(page, msgCount, ctx);
   const reply = await lastReply(page);
-  await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+  if (await page.locator('copilot-chat-assistant-message').count()) await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500); // HARNESS: skip when no reply (no 30 s dead wait, v2 voice sync)
   await finish(page, config, ctx,
     !shown ? 'The panel never showed "Priority: high" after the click.'
     : !/\bhigh\b/i.test(reply) ? `The agent did not answer "high" after agent.setState: "${reply.slice(0, 160)}"` : undefined);

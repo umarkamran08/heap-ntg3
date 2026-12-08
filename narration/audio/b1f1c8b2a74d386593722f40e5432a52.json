@@ -1,0 +1,9 @@
+{
+ "text": "So it says, when the backend agent emits an AG-UI interrupt, the store holds the pending decision. But, uh, there's no Antigravity backend that emits an interrupt, not here and not linked anywhere.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.464,
+ "file": "b1f1c8b2a74d386593722f40e5432a52.mp3",
+ "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
+ "at": "evidence"
+}
