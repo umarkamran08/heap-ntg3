@@ -3,39 +3,35 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless UI page for Google Antigravity with Angular, and umm, there's a problem on it I want to show you."
+   "text": "Alright, the Headless UI page, Google Antigravity with Angular, and it breaks for me."
   },
   {
    "at": "evidence",
-   "text": "So this run agent line, straight from the page, is what breaks. With the packages you get today, it doesn't compile."
+   "text": "This run agent line, umm, straight from the page, doesn't build with today's packages."
   },
   {
    "at": "ide",
-   "text": "Here's my Angular project, the headless chat component is the doc's code copied in, apart from one cast I had to add so the other pages build."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "This is my app, the page's code is in there."
   },
   {
    "at": "demo",
-   "text": "Ok, let's open the demo. The headless chat loads fine for now, because the cast is still in there."
+   "text": "Ok, let's see it."
   },
   {
-   "at": "sent",
-   "text": "Now I'm putting the page's exact line back in, and uh, the dev server rebuilds."
+   "at": "action",
+   "text": "I'm putting the page's line back exactly as it's written."
   },
   {
-   "at": "build-error",
-   "text": "And there it is, a type error, abstract agent is missing a bunch of properties, so the app won't compile at all."
+   "at": "error",
+   "text": "And the app fails to compile, a type error right on that line."
   },
   {
    "at": "notepad",
-   "text": "So basically, the Angular package pins an older AG-UI client than CopilotKit core, so you end up with two copies of the agent type, and the page's own line breaks the build."
+   "text": "So the headless chat should just send your message, but the packages pull in two versions of the agent type, and the page's own line breaks the build."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "Ok, that needs fixing."
   }
  ],
  "page": "clf-headless-ui"
