@@ -113,7 +113,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui', // v2 build shape dropped 2026-12-08: on @copilotkit/angular 0.7.0 the page's line compiles (run 47995310757), status drift for the owner
+    id: 'clf-headless-ui', // working on @copilotkit/angular 0.7.0 (run 47995310757; was FINDINGS.md #14, owner 2026-12-08)
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',

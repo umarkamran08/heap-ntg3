@@ -10,13 +10,6 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/c
 - **Result:** the backend code as published fails at import (`NameError`). No working Angular app can be built from the page without guessing.
 - **Confirmed by harness:** `backend/agents/_common.py` (the showcase file the snippet comes from, with its imports and constants), a HARNESS `build_registry()` in `backend/agent_server.py` and `frontend/server.ts` (`CopilotRuntime` + `createCopilotNodeListener` + `HttpAgent` to `http://localhost:8281/default`) make the chat answer ("Yes, I'm here! Fun fact: Benjamin Franklin's famous kite experiment…").
 
-### [Headless UI](https://docs.copilotkit.ai/angular/google-antigravity/custom-look-and-feel/headless-ui)
-**#14 With today's packages the page's `runAgent({ agent })` line fails to compile.**
-- **Doc:** `await this.copilotKit.core.runAgent({ agent });`
-- **Error:** `ng serve`: `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries`.
-- **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.91.0 (what the reader gets through angular's `^1.79.1` range from the quickstart's unversioned install) uses 1.0.5, so two `AbstractAgent` types meet on this line.
-- **Confirmed by harness:** a HARNESS cast (`agent: agent as any`) on that line lets the app compile; the chat then works.
-
 ### [Open Generative UI](https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/open-generative-ui)
 **#8 Only the frontend config is shown; the runtime `openGenerativeUI` flag is never shown.**
 - **Doc:** "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer." and `provideCopilotKit({ …, openGenerativeUI: { sandboxFunctions: [setDashboardFilter] } })`.
@@ -70,3 +63,6 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/c
 - "Next steps" links drop `/google-antigravity` (e.g. `/angular/prebuilt-components`).
 
 ## Build-only
+
+## Resolved on @copilotkit/angular 0.7.0
+- [Headless UI](https://docs.copilotkit.ai/angular/google-antigravity/custom-look-and-feel/headless-ui) (was #14): the page's `await this.copilotKit.core.runAgent({ agent });` failed `ng serve` with TS2739 on 0.6.0 (two `@ag-ui/client` copies: angular pinned 1.0.2, core 1.91.0 used 1.0.5). On 0.7.0 the verbatim line compiles (run 47995310757); the HARNESS cast is removed.

@@ -283,20 +283,17 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    14
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: ng serve fails with TS2739 on runAgent({ agent }) with today's packages."
+    "Working"
    ],
    "block": null,
    "links": [
     {
-     "text": "Issue",
+     "text": "Headless UI - JS",
      "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
      "loom": "https://www.loom.com/share/3ec3430827a94e99bb42bb4d6a7bcb03",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-07-ClfHeadlessUi.json",
      "filmed": "2026-12-07"
     }
    ],
@@ -304,21 +301,6 @@
     "verdict": null,
     "approvedAt": null,
     "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "await this.copilotKit.core.runAgent({ agent });",
-      "caption": "ng serve fails TS2739 on this line with today packages: @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.91.0 uses 1.0.5 (FINDINGS.md #14)"
-     }
-    ],
-    "note": [
-     "page says call copilotKit.core.runAgent with the agent and the headless chat sends ur message",
-     "with todays install ng serve wont even compile,ts2739 type abstractagent is missing _threadId maxEnforcedEntries",
-     "angular 0.6.0 pins ag-ui client 1.0.2 exact but core 1.91 uses 1.0.5,so u get two copies of abstractagent",
-     "the runAgent line straight from the page is what breaks,i had to cast it to get the rest of the app building"
-    ]
    }
   },
   {
