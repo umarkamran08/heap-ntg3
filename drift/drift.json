@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T19:38:57.246Z",
+  "checkedAt": "2026-12-09T07:32:53.584Z",
   "root": "angular/google-antigravity",
   "state": "drift",
   "unknown": [],
@@ -51,13 +51,7 @@
       "url": "https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/a2ui",
       "tracked": true,
       "active": true,
-      "state": "changed",
-      "kinds": [
-        "prose"
-      ],
-      "severity": "LOW",
-      "added": 1,
-      "removed": 1
+      "state": "same"
     },
     {
       "docPath": "generative-ui/mcp-apps",
@@ -182,8 +176,8 @@
         "structure"
       ],
       "severity": "HIGH",
-      "added": 119,
-      "removed": 28
+      "added": 113,
+      "removed": 127
     }
   ],
   "sidebar": {
@@ -204,7 +198,7 @@
       "docPath": "webmcp",
       "ids": [],
       "reasons": [
-        "HIGH code, structure (+119 / -28)"
+        "HIGH code, structure (+113 / -127)"
       ],
       "labels": [
         "WebMCP"

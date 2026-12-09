@@ -15,40 +15,40 @@
    "/angular/google-antigravity/shared-state/streaming"
   ],
   "/angular/google-antigravity/prebuilt-components": [],
-  "/angular/google-antigravity/custom-look-and-feel/css": [],
-  "/angular/google-antigravity/custom-look-and-feel/slots": [],
-  "/angular/google-antigravity/custom-look-and-feel/headless-ui": [],
   "/angular/google-antigravity/multimodal-attachments": [],
   "/angular/google-antigravity/voice": [
    "/angular/google-antigravity/voice"
   ],
+  "/angular/google-antigravity/custom-look-and-feel/css": [],
+  "/angular/google-antigravity/custom-look-and-feel/slots": [],
+  "/angular/google-antigravity/custom-look-and-feel/headless-ui": [],
   "/angular/google-antigravity/generative-ui/tool-based": [],
   "/angular/google-antigravity/generative-ui/tool-rendering": [],
+  "/angular/google-antigravity/generative-ui/a2ui": [],
   "/angular/google-antigravity/prebuilt-components/copilot-threads-drawer": [],
   "/angular/google-antigravity/headless-threads": [],
-  "/angular/google-antigravity/generative-ui/a2ui": [],
   "/angular/google-antigravity/generative-ui/mcp-apps": [],
   "/angular/google-antigravity/generative-ui/open-generative-ui": [],
-  "/angular/google-antigravity/shared-state": [],
-  "/angular/google-antigravity/shared-state/agent-readonly": [],
   "/angular/google-antigravity/human-in-the-loop": [],
   "/angular/google-antigravity/human-in-the-loop/useInterrupt": [],
   "/angular/google-antigravity/human-in-the-loop/headless": [],
-  "/angular/google-antigravity/inspector": [
-   "/angular/google-antigravity/troubleshooting/event-inspector"
-  ],
-  "/angular/google-antigravity/generative-ui": [],
+  "/angular/google-antigravity/shared-state": [],
+  "/angular/google-antigravity/shared-state/agent-readonly": [],
   "/angular/google-antigravity/auth": [
    "/angular/google-antigravity/backend/copilot-runtime",
    "/angular/google-antigravity/backend/runtime-endpoints",
    "/angular/google-antigravity/runtime-server-adapter"
   ],
-  "/angular/google-antigravity/build-with-agents": [],
+  "/angular/google-antigravity/inspector": [
+   "/angular/google-antigravity/troubleshooting/event-inspector"
+  ],
   "/angular/google-antigravity/community-frameworks": [],
+  "/angular/google-antigravity/generative-ui": [],
+  "/angular/google-antigravity/build-with-agents": [],
+  "/angular/google-antigravity/telemetry": [],
   "/angular/google-antigravity/vs-code-extension": [
    "/angular/google-antigravity/troubleshooting/event-inspector"
   ],
-  "/angular/google-antigravity/telemetry": [],
   "/angular/google-antigravity/runtime-server-adapter": [
    "/angular/google-antigravity/intelligence/quickstart"
   ]
