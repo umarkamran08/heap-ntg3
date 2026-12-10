@@ -1,21 +1,19 @@
 {
  "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the Headless Interrupts page, for Antigravity in Angular, and umm, there's a problem on it I want to show you."
+   "text": "I'm on the Headless Interrupts page, Antigravity on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "So it says, when the backend agent emits an AG-UI interrupt, the store holds the pending decision. But, uh, there's no Antigravity backend that emits an interrupt, not here and not linked anywhere."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, you have to write your own interrupting agent before any of this can work, and the page never shows how."
+   "text": "The problem is this ticketing agent, uh, the page never shows the backend code for it."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "So please add that agent. Thank you."
   }
  ],
  "page": "headless-interrupts"

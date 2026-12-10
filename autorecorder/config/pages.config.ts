@@ -21,7 +21,7 @@ const COMMON = { filePath: 'backend/agents/_common.py', startLine: 58, endLine: 
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'quickstart', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Quickstart (Angular)',
     videoName: 'Quickstart',
     docPath: '',
@@ -278,7 +278,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'use-interrupt', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     docPath: 'human-in-the-loop/useInterrupt',
@@ -293,7 +293,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'headless-interrupts', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'headless-interrupts', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     docPath: 'human-in-the-loop/headless',

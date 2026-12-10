@@ -124,11 +124,7 @@
     "evidence": [
      {
       "text": "AGENT_REGISTRY = build_registry()",
-      "caption": "Backend is a fragment: build_registry is never defined; _common.py has no imports or constants (FINDINGS.md #1)"
-     },
-     {
-      "text": "Expose the selected backend through Copilot Runtime",
-      "caption": "Runtime step is only this callout; no Node runtime server or start command for Angular, the runtime guide loops back here"
+      "caption": "build_registry is never defined; no Angular runtime server either"
      }
     ],
     "note": [
@@ -692,12 +688,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent pauses for input",
-      "caption": "No Antigravity backend that pauses is shown or linked"
-     },
-     {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "So the default agent never interrupts and this never fires"
+      "caption": "No Antigravity agent that pauses is shown"
      }
     ],
     "note": [
@@ -741,8 +733,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent emits an AG-UI interrupt",
-      "caption": "No Antigravity interrupt backend is shown or linked; a reader has to write one"
+      "text": "injectAgentStore(\"ticketing\")",
+      "caption": "No ticketing agent and no Antigravity backend that interrupts"
      }
     ],
     "note": [

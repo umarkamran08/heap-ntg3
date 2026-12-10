@@ -1,25 +1,19 @@
 {
  "clip": "ANTIGRAVITY-angular-01-Quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Angular quickstart for Google Antigravity, and umm, there's a problem on it I want to show you."
+   "text": "I'm on the Angular quickstart for Google Antigravity, and I'm reporting an issue with it."
   },
   {
    "at": "evidence",
-   "text": "So the backend part calls build registry right here, but, uh, it's never defined anywhere, and the file has no imports or constants at all. It's just a fragment."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And then the runtime step is just this one callout. There's no Node runtime server and no start command for Angular, and the guide it points to just loops back to the quickstart."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the page says connect the backend, run the runtime and the Angular app, and chat works, but the backend is a fragment and the runtime side for Angular just isn't there."
+   "text": "The problem is this snippet, it calls build registry, and, uh, that isn't defined anywhere on the page."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "There's no runtime server for Angular either. So please add the missing code. Thank you."
   }
  ],
  "page": "quickstart"

@@ -1,25 +1,19 @@
 {
  "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Pausing the Agent for Input page, for Antigravity on Angular, and umm, there's a problem on this one I want to show you."
+   "text": "Okay, this is the Pausing the Agent for Input page, Antigravity on Angular, and there's an issue here."
   },
   {
    "at": "evidence",
-   "text": "So the page starts from, when the backend agent pauses for input. But, uh, there's no Antigravity agent that pauses, not on this page and not linked anywhere."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And this inject interrupt call watches the default agent. Thing is, umm, the default agent never pauses, so this never fires and nothing shows up."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, you'd have to write your own pausing agent first, and the page doesn't give you one, so the frontend part alone can't work."
+   "text": "This snippet waits for the agent to pause, but, uh, the page has no Antigravity agent that pauses."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "So please add the backend code for it. Thank you."
   }
  ],
  "page": "use-interrupt"
