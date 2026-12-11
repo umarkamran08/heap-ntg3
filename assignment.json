@@ -109,9 +109,9 @@
     {
      "text": "Not Working",
      "clip": "ANTIGRAVITY-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/149e289be1d743c087038a250dfeb9b8",
+     "loom": "https://www.loom.com/share/8fc331afac9340d68e7cf97a1cf8ac64",
      "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -523,7 +523,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "object opts the frontend into the built-in sandboxed",
+      "text": "sandboxFunctions: [setDashboardFilter],",
       "caption": "Only the frontend config is shown; the runtime openGenerativeUI flag that turns it on is never shown"
      }
     ],
@@ -569,8 +569,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "then ask the agent for the current priority",
-      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'; the page never shows experimental_app_state=True + a get_shared_state prompt (not proven to be the cause)"
+      "text": "agent.setState({ ...current, priority });",
+      "caption": "Agent gives no reply after setState: the run fails with 'Model produced invalid output'"
      }
     ],
     "note": [
@@ -616,7 +616,7 @@
     "evidence": [
      {
       "text": "connectAgentContext(() => ({",
-      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'; the page never shows experimental_app_context=True + a get_app_context instruction (not proven to be the cause)"
+      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'"
      }
     ],
     "note": [
@@ -674,9 +674,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/9ec087016e2b46d79523f1c871871cc6",
+     "loom": "https://www.loom.com/share/094ff33a8a134f19b615ba64e88712e8",
      "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -719,9 +719,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/235c5ac2315640a2a00b3c93ffcac56c",
+     "loom": "https://www.loom.com/share/6d2820c8c1234a3d8ac409938b06838e",
      "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {

@@ -1,0 +1,11 @@
+{
+ "text": "if I set the priority to high and ask the agent about it, it should say high.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.252,
+ "file": "c888180ae4c0aaa6b38a112fa24f4fe4.mp3",
+ "clip": "ANTIGRAVITY-angular-16-SharedState",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

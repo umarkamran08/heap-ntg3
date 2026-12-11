@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it for my name, my timezone and the selected record, it should tell me all three.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "831a4026abac3e7f69c025b040cee882.mp3",
+ "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

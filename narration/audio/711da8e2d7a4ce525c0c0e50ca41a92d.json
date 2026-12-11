@@ -1,0 +1,11 @@
+{
+ "text": "Uh, but as you can see there's no reply at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.517,
+ "file": "711da8e2d7a4ce525c0c0e50ca41a92d.mp3",
+ "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,62 +1,40 @@
 {
  "clip": "ANTIGRAVITY-angular-16-SharedState",
+ "page": "shared-state",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Shared State page, Antigravity on Angular, and umm, something's not right with it."
+   "text": "So this is the Shared State page, Antigravity on Angular, and there's an issue here."
   },
   {
    "at": "evidence",
-   "text": "It says to set the state, then ask the agent for the current priority, and it should answer, uh, but it never does for me."
+   "text": "This snippet sets the priority, and then the agent should be able to read it."
   },
   {
    "at": "ide",
-   "text": "So, here's my project, and the page's code is in here as written."
-  },
-  {
-   "at": "+",
-   "text": "The chat component is, umm, in this other tab."
-  },
-  {
-   "at": "added",
-   "text": "And this build registry bit in the agent server, I had to write myself, because the quickstart never defines it."
+   "text": "This is my project, with the code from the page in this file,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and here are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's start."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'll set the priority to high, then, umm, ask the agent what it is, and it should read that back."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, umm, waiting."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still nothing."
+   "text": "if I set the priority to high and ask the agent about it, it should say high."
   },
   {
    "at": "result",
-   "text": "The panel shows high, but the agent never answers, the run just errors out."
-  },
-  {
-   "at": "server-error",
-   "text": "And the server log shows the run failing, the model gave output it couldn't use."
-  },
-  {
-   "at": "notepad",
-   "text": "So the agent should read the state the app sets, it never answers, and the Antigravity options for that are nowhere on the page."
+   "text": "But as you can see the panel says high, and, uh, the agent never answers."
   },
   {
    "at": "+",
-   "text": "So that's the issue, thanks for looking."
+   "text": "The run just fails. So please look into this one. Thank you."
   }
- ],
- "page": "shared-state"
+ ]
 }

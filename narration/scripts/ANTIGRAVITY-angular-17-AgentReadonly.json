@@ -1,62 +1,40 @@
 {
  "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+ "page": "agent-readonly",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, Agent Read-Only Context, Google Antigravity with Angular, and umm, it's not working."
+   "text": "This is the Agent Read-Only Context page, Antigravity on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "This call is supposed to hand app values like the name and timezone to the agent, uh, so it can answer with them."
+   "text": "So this snippet sends the user's name and timezone to the agent."
   },
   {
    "at": "ide",
-   "text": "Here's the app, with the doc's code in it, umm, as written."
-  },
-  {
-   "at": "+",
-   "text": "And the selection part is in this other tab."
+   "text": "So here's my project, and this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are my CopilotKit versions."
   },
   {
    "at": "demo",
-   "text": "Let's run it and see."
+   "text": "Now moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking the agent who I am and what's selected, so it should, umm, answer from that context."
-  },
-  {
-   "at": "+",
-   "text": "It should come back with my name, the London timezone, and, uh, the record I've got selected."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a while."
+   "text": "if I ask it for my name, my timezone and the selected record, it should tell me all three."
   },
   {
    "at": "result",
-   "text": "And no reply comes back, nothing at all."
-  },
-  {
-   "at": "server-error",
-   "text": "The server log shows the run failing, the model's output came back in a bad format."
-  },
-  {
-   "at": "notepad",
-   "text": "So the context should reach the agent, it never does, and the setting and instruction Antigravity needs for it aren't on the page."
+   "text": "Uh, but as you can see there's no reply at all."
   },
   {
    "at": "+",
-   "text": "So, umm, please look into it."
+   "text": "The run just fails. So please check this one. Thank you."
   }
- ],
- "page": "agent-readonly"
+ ]
 }

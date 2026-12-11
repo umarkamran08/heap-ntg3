@@ -226,7 +226,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -234,7 +234,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/open-generative-ui/app.config.ts',
     startLine: 1,
     endLine: 35,
-    extraTabs: [RUNTIME],
     prompt: 'Generate a small interactive UI right here in the chat: three buttons All, Open and Closed. Clicking one should set the dashboard filter.',
     waitAfterPromptMs: 3000,
   },
@@ -242,7 +241,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'shared-state', look: 'b', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -250,11 +249,10 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/workspace.component.ts',
     startLine: 1,
     endLine: 48,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/shared-state-chat.component.ts', startLine: 1, endLine: 29 }, AGENT],
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'agent-readonly', look: 'b', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',
@@ -262,7 +260,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/account-context.component.ts',
     startLine: 1,
     endLine: 34,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/selection-context.component.ts', startLine: 1, endLine: 24 }],
     prompt: 'What is my name and timezone, and which record is selected?',
   },
   {

@@ -1,58 +1,40 @@
 {
  "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
+ "page": "open-generative-ui",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So, this is Open Generative UI for Google Antigravity on Angular, and umm, I'm reporting a problem with it."
+   "text": "I'm on the Open Generative UI page, Antigravity on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "It only shows the frontend side that opts into the sandbox, uh, the runtime flag that actually turns it on is never shown."
+   "text": "So this setting is supposed to let the agent put its own small UI inside the chat."
   },
   {
    "at": "ide",
-   "text": "Ok so here's the project, and this config is, umm, copied straight from the page."
-  },
-  {
-   "at": "added",
-   "text": "And this runtime file I had to write myself, umm, the Angular quickstart never shows one for Antigravity."
+   "text": "This is my project, and this file has the config from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's try it out, then."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking for a few filter buttons, so, umm, a little sandboxed UI should stream right into the chat."
-  },
-  {
-   "at": "+",
-   "text": "And clicking one should, umm, set the filter."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's generating."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I ask it for three filter buttons, it should build them right here in the chat."
   },
   {
    "at": "result",
-   "text": "Uh, no sandbox at all, it just answers in plain text."
-  },
-  {
-   "at": "notepad",
-   "text": "So the sandboxed UI should stream into the chat, it never does, because the runtime flag that switches it on is never shown."
+   "text": "But, uh, as you can see it only replies with text, and no UI shows up."
   },
   {
    "at": "+",
-   "text": "Could someone look at that?"
+   "text": "The page never shows how to turn this on in the runtime. So please add that part. Thank you."
   }
- ],
- "page": "open-generative-ui"
+ ]
 }

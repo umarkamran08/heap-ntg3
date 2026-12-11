@@ -1,0 +1,11 @@
+{
+ "text": "So this setting is supposed to let the agent put its own small UI inside the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "405aa340088f821e7e4a4409a7b345e9.mp3",
+ "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
