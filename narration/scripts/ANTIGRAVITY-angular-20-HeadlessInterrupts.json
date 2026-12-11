@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this ticketing agent, uh, the page never shows the backend code for it."
+   "text": "So the agent's supposed to emit an interrupt, and the store holds it until you approve or reject."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This connects to an agent called ticketing. But, uh, the page never gives you that agent, so nothing emits the interrupt."
   },
   {
    "at": "+",
-   "text": "So please add that agent. Thank you."
+   "text": "So please add the backend code for that agent. Thank you."
   }
  ],
  "page": "headless-interrupts"

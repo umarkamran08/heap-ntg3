@@ -226,7 +226,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'open-generative-ui', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */, // AUTORECORDER §2b A: doc + evidence only (owner 2026-12-12)
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -241,7 +241,7 @@ export const PAGES = definePages([
   // --- group: shared-state, agent-readonly, human-in-the-loop, use-interrupt, headless-interrupts, webmcp,
   //     multi-agent-subagents (keep after open-generative-ui, before auth) ---
   {
-    id: 'shared-state', look: 'b', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'shared-state', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A: doc + evidence only (owner 2026-12-12)
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -252,7 +252,7 @@ export const PAGES = definePages([
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly', look: 'b', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'agent-readonly', look: 'b', shape: 'doc', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */, // AUTORECORDER §2b A: doc + evidence only (owner 2026-12-12)
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',

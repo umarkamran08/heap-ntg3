@@ -109,7 +109,7 @@
     {
      "text": "Not Working",
      "clip": "ANTIGRAVITY-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/8fc331afac9340d68e7cf97a1cf8ac64",
+     "loom": "https://www.loom.com/share/f395facd51514da9a8ae8b261870c393",
      "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
      "filmed": "2026-12-11"
     }
@@ -123,8 +123,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "app = create_antigravity_app(AGENT_REGISTRY)",
+      "select": "app = create_antigravity_app(AGENT_REGISTRY)"
+     },
+     {
       "text": "AGENT_REGISTRY = build_registry()",
-      "caption": "build_registry is never defined; no Angular runtime server either"
+      "caption": "build_registry is never defined; no Angular runtime server either",
+      "select": "AGENT_REGISTRY = build_registry()",
+      "quickScroll": true
      }
     ],
     "note": [
@@ -509,9 +515,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/c28c7478e71c4ff2bedd5950a1a7084d",
+     "loom": "https://www.loom.com/share/52398d5b6ba948ccbb0b354ac4555661",
      "narration": "narration/scripts/ANTIGRAVITY-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -523,7 +529,12 @@
     "level": 1,
     "evidence": [
      {
-      "text": "sandboxFunctions: [setDashboardFilter],",
+      "text": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat",
+      "select": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat"
+     },
+     {
+      "text": "openGenerativeUI: {",
+      "select": "openGenerativeUI: {",
       "caption": "Only the frontend config is shown; the runtime openGenerativeUI flag that turns it on is never shown"
      }
     ],
@@ -548,16 +559,16 @@
     9
    ],
    "notes": [
-    "Issue: after agent.setState the run fails ('Model produced invalid output … improper format stop reason'), no reply."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to read the state; after agent.setState the run fails ('Model produced invalid output … improper format stop reason'), no reply."
    ],
    "block": null,
    "links": [
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/78922eeab33d4b879d40f6cf83b31f02",
+     "loom": "https://www.loom.com/share/76ff16765b2f4e1abadfeb317d33b1ee",
      "narration": "narration/scripts/ANTIGRAVITY-angular-16-SharedState.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -569,8 +580,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "agent.setState({ ...current, priority });",
-      "caption": "Agent gives no reply after setState: the run fails with 'Model produced invalid output'"
+      "text": "then ask the agent for the current priority",
+      "select": "then ask the agent for the current priority"
+     },
+     {
+      "text": "Write through the plain AG-UI agent at",
+      "select": "Write through the plain AG-UI agent at",
+      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the state; the run fails with 'Model produced invalid output'"
      }
     ],
     "note": [
@@ -594,16 +610,16 @@
     10
    ],
    "notes": [
-    "Issue: with connectAgentContext values set the run fails ('Model produced invalid output … improper format stop reason'), no reply."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to read the context; with connectAgentContext values set the run fails ('Model produced invalid output … improper format stop reason'), no reply."
    ],
    "block": null,
    "links": [
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
-     "loom": "https://www.loom.com/share/604bdaae424e489893095c206ee983b3",
+     "loom": "https://www.loom.com/share/60bf17ea235248cc90b93713a0e31f0b",
      "narration": "narration/scripts/ANTIGRAVITY-angular-17-AgentReadonly.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "review": {
@@ -615,8 +631,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Send application-owned values to the agent with connectAgentContext or CopilotKitAgentContext.",
+      "select": "Send application-owned values to the agent"
+     },
+     {
       "text": "connectAgentContext(() => ({",
-      "caption": "Agent gives no reply: the run fails with 'Model produced invalid output'"
+      "select": "connectAgentContext(() => ({",
+      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the context; the run fails with 'Model produced invalid output'"
      }
     ],
     "note": [
@@ -674,7 +695,7 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/094ff33a8a134f19b615ba64e88712e8",
+     "loom": "https://www.loom.com/share/902d51dbbd2140cfb009482350ac5ddb",
      "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
      "filmed": "2026-12-11"
     }
@@ -719,7 +740,7 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/6d2820c8c1234a3d8ac409938b06838e",
+     "loom": "https://www.loom.com/share/015cd15497a24dfa93ade20f2cc5f46c",
      "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
      "filmed": "2026-12-11"
     }
@@ -733,8 +754,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+     },
+     {
       "text": "injectAgentStore(\"ticketing\")",
-      "caption": "No ticketing agent and no Antigravity backend that interrupts"
+      "caption": "No ticketing agent and no Antigravity backend that interrupts",
+      "select": "injectAgentStore(\"ticketing\")"
      }
     ],
     "note": [

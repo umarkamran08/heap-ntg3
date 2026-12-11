@@ -1,0 +1,11 @@
+{
+ "text": "So you click Mark high priority, and the agent's supposed to answer high.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.716,
+ "file": "a8fd7120f97bd948f07e4c6d9b5eedcf.mp3",
+ "clip": "ANTIGRAVITY-angular-16-SharedState",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

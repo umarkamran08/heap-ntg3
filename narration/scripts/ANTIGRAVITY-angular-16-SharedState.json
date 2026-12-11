@@ -10,31 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet sets the priority, and then the agent should be able to read it."
+   "text": "So you click Mark high priority, and the agent's supposed to answer high."
   },
   {
-   "at": "ide",
-   "text": "This is my project, with the code from the page in this file,"
-  },
-  {
-   "at": "versions",
-   "text": "and here are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I set the priority to high and ask the agent about it, it should say high."
-  },
-  {
-   "at": "result",
-   "text": "But as you can see the panel says high, and, uh, the agent never answers."
+   "at": "evidence#2",
+   "text": "This sets the state from the app. But, uh, there's nothing on this page for the Antigravity agent."
   },
   {
    "at": "+",
-   "text": "The run just fails. So please look into this one. Thank you."
+   "text": "So you don't know what your agent needs. Please add that. Thank you."
   }
  ]
 }

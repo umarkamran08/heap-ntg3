@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this snippet, it calls build registry, and, uh, that isn't defined anywhere on the page."
+   "text": "So this should create the FastAPI app that serves your Antigravity agent."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But its registry comes from build registry, and, uh, that function's never defined anywhere on the page."
   },
   {
    "at": "+",
-   "text": "There's no runtime server for Angular either. So please add the missing code. Thank you."
+   "text": "So the backend can't start. Please add the missing code. Thank you."
   }
  ],
  "page": "quickstart"

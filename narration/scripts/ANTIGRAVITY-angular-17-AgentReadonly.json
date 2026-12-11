@@ -10,31 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet sends the user's name and timezone to the agent."
+   "text": "So the app's supposed to send things like your timezone to the agent."
   },
   {
-   "at": "ide",
-   "text": "So here's my project, and this file has the code from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are my CopilotKit versions."
-  },
-  {
-   "at": "demo",
-   "text": "Now moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for my name, my timezone and the selected record, it should tell me all three."
-  },
-  {
-   "at": "result",
-   "text": "Uh, but as you can see there's no reply at all."
+   "at": "evidence#2",
+   "text": "This sends them from the app. But, uh, there's nothing on this page for the Antigravity agent."
   },
   {
    "at": "+",
-   "text": "The run just fails. So please check this one. Thank you."
+   "text": "So you don't know what your agent needs. Please add that. Thank you."
   }
  ]
 }

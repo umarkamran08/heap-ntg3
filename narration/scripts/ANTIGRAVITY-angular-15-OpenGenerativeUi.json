@@ -10,27 +10,11 @@
   },
   {
    "at": "evidence",
-   "text": "So this setting is supposed to let the agent put its own small UI inside the chat."
+   "text": "So the agent's supposed to stream its own little sandboxed UI, right into the Angular chat."
   },
   {
-   "at": "ide",
-   "text": "This is my project, and this file has the config from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for three filter buttons, it should build them right here in the chat."
-  },
-  {
-   "at": "result",
-   "text": "But, uh, as you can see it only replies with text, and no UI shows up."
+   "at": "evidence#2",
+   "text": "This sets it up on the frontend. But, uh, that's all this page gives you."
   },
   {
    "at": "+",
