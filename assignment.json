@@ -5,8 +5,8 @@
  "docBase": "https://docs.copilotkit.ai/angular/google-antigravity/",
  "versions": {
   "@copilotkit/angular": "0.7.0",
-  "@copilotkit/runtime": "1.93.0",
-  "@copilotkit/core": "1.93.0"
+  "@copilotkit/runtime": "1.93.1",
+  "@copilotkit/core": "1.93.1"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -109,9 +109,9 @@
     {
      "text": "Not Working",
      "clip": "ANTIGRAVITY-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/54b462d9767d4786bef9a31e3be2cac3",
+     "loom": "https://www.loom.com/share/6f9c4cb6f31e44159bc1d4f4f348a50c",
      "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -159,9 +159,9 @@
     {
      "text": "Prebuilt Components - Angular",
      "clip": "ANTIGRAVITY-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/72b5595882904e739c00d2d1c99872f3",
+     "loom": "https://www.loom.com/share/6c8dcffc76f943b9b16c775273097a5b",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -186,9 +186,9 @@
     {
      "text": "Multimodal Attachments - Angular",
      "clip": "ANTIGRAVITY-angular-03-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/23d274a8e79345c0bd48475d5844da53",
+     "loom": "https://www.loom.com/share/d07af308396f446697780e15a47673d9",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -213,8 +213,8 @@
     {
      "text": "Voice - JS",
      "clip": "ANTIGRAVITY-angular-04-Voice",
-     "loom": "https://www.loom.com/share/d38be02b542e43039918e43a1c507298",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/5134fe72fe1c48b9bde10ba31995c916",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -239,9 +239,9 @@
     {
      "text": "CSS Customization - Angular",
      "clip": "ANTIGRAVITY-angular-05-ClfCss",
-     "loom": "https://www.loom.com/share/0abb538d9a2248599cb115879c233c67",
+     "loom": "https://www.loom.com/share/90fc7154ff0d40b99cb4b634fe7fa655",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -266,9 +266,9 @@
     {
      "text": "Slots (Subcomponents) - Angular",
      "clip": "ANTIGRAVITY-angular-06-ClfSlots",
-     "loom": "https://www.loom.com/share/4ab2851e9dee40779aaade70dc68f6ec",
+     "loom": "https://www.loom.com/share/ce22fc88006d459d8ef09592cf0e3571",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -295,8 +295,8 @@
     {
      "text": "Headless UI - JS",
      "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/4c6dbb5934944f4990dba55abcdac512",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/a3e7f21b19564728add02d927d10b953",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -323,8 +323,8 @@
     {
      "text": "Threads Drawer - JS",
      "clip": "ANTIGRAVITY-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/bda60b0f12ff4716b4f7cc371397b976",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/61d21cfde5024c149480f1866ff2d5de",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -351,8 +351,8 @@
     {
      "text": "Headless Threads - JS",
      "clip": "ANTIGRAVITY-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/d09afc005aee4c6ea1cde9b0466c9a06",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/6142274205fc496797bd4dd9b86b4d6c",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -377,9 +377,9 @@
     {
      "text": "Frontend Tools - Angular",
      "clip": "ANTIGRAVITY-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/317d18fd299442dcbd0119dcf14130d1",
+     "loom": "https://www.loom.com/share/9f9c4b98a0174134a91c08e73d9ccc1a",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -404,9 +404,9 @@
     {
      "text": "Components as Tools - Angular",
      "clip": "ANTIGRAVITY-angular-11-GenUiToolBased",
-     "loom": "https://www.loom.com/share/dfde4346dbea432ea02c537dbf0b8ab2",
+     "loom": "https://www.loom.com/share/b5e94107065347698fd6e00ab7796198",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -433,8 +433,8 @@
     {
      "text": "Tool Call Rendering - JS",
      "clip": "ANTIGRAVITY-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/24654a85cea8476ea28a4e9e8a21d66b",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/40904854e74d4e9c954d3327f21ab121",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -485,8 +485,8 @@
     {
      "text": "MCP Apps - JS",
      "clip": "ANTIGRAVITY-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/138b8dae574b4ed5880fa102c26d8f13",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/801b0a3806644398946285472eeac65d",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -515,9 +515,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/230e959c37ea4330892fb2068d48b38c",
+     "loom": "https://www.loom.com/share/d6a55a066f48446ea3174aae523351c9",
      "narration": "narration/scripts/ANTIGRAVITY-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -566,9 +566,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/a73c8c23584b45ccb06dd7802f5a37bf",
+     "loom": "https://www.loom.com/share/d371457656dc49caa5da3fb856d2df94",
      "narration": "narration/scripts/ANTIGRAVITY-angular-16-SharedState.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -617,9 +617,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
-     "loom": "https://www.loom.com/share/02b4a65a6bdd40a69a5e53710d43c5fb",
+     "loom": "https://www.loom.com/share/b160c8112733460e9b106d057e0d26c6",
      "narration": "narration/scripts/ANTIGRAVITY-angular-17-AgentReadonly.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -664,9 +664,9 @@
     {
      "text": "HITL Overview - Angular",
      "clip": "ANTIGRAVITY-angular-18-HitlOverview",
-     "loom": "https://www.loom.com/share/7bc2be26de4a447b9814fb143078aede",
+     "loom": "https://www.loom.com/share/6bdcdf08d8874eb0a70afe8849779a40",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -695,9 +695,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/5025988ea1154dd2b048d3ba40b49699",
+     "loom": "https://www.loom.com/share/8b2796a6384740e79899ae49b8440ffa",
      "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -740,9 +740,9 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/93e43b8626c345499347491997c7f84e",
+     "loom": "https://www.loom.com/share/24f016af8127429bb95a97c1b9059b8e",
      "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -786,9 +786,9 @@
     {
      "text": "WebMCP - Angular",
      "clip": "ANTIGRAVITY-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/9cd8ae20b2f040549a2654722b08e163",
+     "loom": "https://www.loom.com/share/ba254be184f349a5b58e689693fd43bf",
      "narration": null,
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
@@ -813,8 +813,8 @@
     {
      "text": "Sub-agents - JS",
      "clip": "ANTIGRAVITY-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/37de071d8b114cf2b0bfb573a6f85897",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/1208897653844325aa7291cce5094d68",
+     "filmed": "2026-12-21"
     }
    ],
    "review": {
