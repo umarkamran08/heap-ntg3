@@ -46,6 +46,7 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1, `@copilotkit/c
 ## Minor notes
 
 - Threads Drawer (#3): needs CopilotKit Intelligence (threads license).
+- CSS Customization: the page's CSS colours the whole message row blue; the user message bubble itself stays grey.
 - Voice (#2): backend setup link leads to the React voice page; transcriptionService moves to the Angular runtime as is.
 - Headless Threads (#4): selectedThreadId is never defined, add a signal; list needs CopilotKit Intelligence.
 - A2UI (#6): productCatalog is never defined; basicCatalog from the runtime guide works.

@@ -233,7 +233,9 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [],
-   "notes": [],
+   "notes": [
+    "Note: the user message bubble stays grey, only the row behind it turns blue."
+   ],
    "block": null,
    "links": [
     {
