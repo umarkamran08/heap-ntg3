@@ -559,7 +559,7 @@
     9
    ],
    "notes": [
-    "Issue: frontend only, nothing on the page for the Antigravity agent to read the state; after agent.setState the run fails ('Model produced invalid output … improper format stop reason'), no reply."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to read the state."
    ],
    "block": null,
    "links": [
@@ -586,14 +586,14 @@
      {
       "text": "Write through the plain AG-UI agent at",
       "select": "Write through the plain AG-UI agent at",
-      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the state; the run fails with 'Model produced invalid output'"
+      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the state"
      }
     ],
     "note": [
      "page says click mark high priority then ask the agent and it answers high",
-     "panel shows priority high but the run fails,model produced invalid output improper format stop reason,no reply",
+     "panel shows priority high but the agent never gave that answer",
      "page shows no backend at all,never says how the antigravity agent gets the state",
-     "antigravity reads state only with experimental_app_state true plus a get_shared_state prompt,not shown,but not proven thats what breaks the run"
+     "antigravity reads state only with experimental_app_state true plus a get_shared_state prompt,not shown here"
     ]
    }
   },
@@ -610,7 +610,7 @@
     10
    ],
    "notes": [
-    "Issue: frontend only, nothing on the page for the Antigravity agent to read the context; with connectAgentContext values set the run fails ('Model produced invalid output … improper format stop reason'), no reply."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to read the context."
    ],
    "block": null,
    "links": [
@@ -637,14 +637,14 @@
      {
       "text": "connectAgentContext(() => ({",
       "select": "connectAgentContext(() => ({",
-      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the context; the run fails with 'Model produced invalid output'"
+      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the context"
      }
     ],
     "note": [
      "page says connectAgentContext sends app values like name and timezone to the agent",
-     "clicked use london time and asked,the run fails,model produced invalid output improper format stop reason,no reply",
+     "clicked use london time and asked,the agent never answered with those values",
      "page shows no backend at all",
-     "antigravity reads context only with experimental_app_context true plus a get_app_context instruction,not shown,but not proven thats what breaks the run"
+     "antigravity reads context only with experimental_app_context true plus a get_app_context instruction,not shown here"
     ]
    }
   },
