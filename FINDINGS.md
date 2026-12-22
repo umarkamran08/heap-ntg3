@@ -10,6 +10,12 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1, `@copilotkit/c
 - **Result:** the backend code as published fails at import (`NameError`). No working Angular app can be built from the page without guessing.
 - **Confirmed by harness:** `backend/agents/_common.py` (the showcase file the snippet comes from, with its imports and constants), a HARNESS `build_registry()` in `backend/agent_server.py` and `frontend/server.ts` (`CopilotRuntime` + `createCopilotNodeListener` + `HttpAgent` to `http://localhost:8281/default`) make the chat answer ("Yes, I'm here! Fun fact: Benjamin Franklin's famous kite experiment…").
 
+### [Tool Call Rendering](https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/tool-rendering)
+**#5 The weather tool fetches an endpoint the page never provides.**
+- **Doc:** ``fetch(`/api/weather?city=${encodeURIComponent(city)}`)`` and "The weather card shows \"Loading weather for Paris\", then the city and the tool result."
+- **Result (CI r50748934102, 2026-12-21; the clip since is doc-only):** the card shows the city, but the tool result is the Angular app's own `index.html` (`<!doctype html> <html lang="en">…`), and the agent says "I couldn't retrieve the weather for Paris: the weather lookup returned a frontend HTML page instead of current conditions." No `/api/weather` route is shown or linked.
+- **Status rule (owner, 2026-12-22):** ❌. A card that renders without the promised data is a failure: the page promises the tool result, and the app shows raw `index.html` in its place. Don't mark it ✅ because the card renders.
+
 ### [Open Generative UI](https://docs.copilotkit.ai/angular/google-antigravity/generative-ui/open-generative-ui)
 **#8 Only the frontend config is shown; the runtime `openGenerativeUI` flag is never shown.**
 - **Doc:** "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer." and `provideCopilotKit({ …, openGenerativeUI: { sandboxFunctions: [setDashboardFilter] } })`.
@@ -45,7 +51,6 @@ Stack: `@copilotkit/angular` 0.7.0, `@copilotkit/runtime` 1.93.1, `@copilotkit/c
 - A2UI (#6): productCatalog is never defined; basicCatalog from the runtime guide works.
 - MCP Apps (#7): page never names an MCP app server; the runtime mcpApps config is only in the Copilot Runtime guide.
 - Sub-agents (#13): the install step leaves out httpx (it is in the linked showcase requirements.txt); the Angular snippet is a showcase excerpt with small helpers (`readDelegations`, `subAgentRendererConfig`) not shown.
-- Tool Call Rendering (#5): the handler fetches `/api/weather`, a placeholder the page doesn't provide; the card renders, its result line is the app's index.html.
 - Quickstart: `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
 - Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; both launchers sit on the same spot, so "Click the popup launcher button" opens the sidebar.
 - Prebuilt Components, Headless Threads: `agentId="support"` is used without saying it must be registered in the runtime.

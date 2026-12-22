@@ -265,14 +265,18 @@ export const runToolRenderingAction: PageActionHandler = async (page, config, _r
   await settle(page, msgCount, ctx);
   if (!shown) {
     mark('error');
+    await writeFinding(page, config.id, config);
     ctx.fail('The weather card never reached "complete": getWeather did not render.');
     return;
   }
   const result = ((await card.locator('p').innerText().catch(() => '')) || '').trim();
   await glideTo(page, card, 2500);
-  // ✅ + Note (owner, 2026-11-20): /api/weather is the reader's own placeholder endpoint; the card rendering is the feature.
-  if (!result || /<!doctype html|<html/i.test(result)) ctx.warn(`Card rendered; tool result is not weather ("${result.slice(0, 60)}"): /api/weather is a placeholder the page doesn't provide.`);
+  // A card without the promised data is a failure, even though it renders (owner, 2026-12-22): keep this ❌.
+  const broken = !result || /<!doctype html|<html/i.test(result);
+  if (broken) mark('error');
   await sleep(1500);
+  await writeFinding(page, config.id, config);
+  if (broken) ctx.fail(`The weather card's tool result is not weather: "${result.slice(0, 100)}" (/api/weather is never provided by the page, so fetch gets the app's index.html).`);
 };
 
 
