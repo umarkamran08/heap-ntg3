@@ -346,7 +346,8 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: selectedThreadId is never defined; the list needs CopilotKit Intelligence."
+    "Note: selectedThreadId is never defined; the list needs CopilotKit Intelligence.",
+    "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
    ],
    "block": null,
    "links": [
