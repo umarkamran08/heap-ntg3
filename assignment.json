@@ -606,13 +606,19 @@
     "level": 1,
     "evidence": [
      {
-      "text": "then ask the agent for the current priority",
-      "select": "then ask the agent for the current priority"
+      "text": "then ask the agent for the current priority. It answers \"high\".",
+      "select": "It answers \"high\".",
+      "caption": "What the page promises"
      },
      {
-      "text": "Write through the plain AG-UI agent at",
-      "select": "Write through the plain AG-UI agent at",
-      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the state"
+      "text": "agent.setState({ ...current, priority });",
+      "select": "agent.setState({ ...current, priority });",
+      "caption": "The app sets the state; no code on the page lets the Antigravity agent read it",
+      "quickScroll": true,
+      "endAt": {
+       "text": "It answers \"high\".",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -657,13 +663,19 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Send application-owned values to the agent with connectAgentContext or CopilotKitAgentContext.",
-      "select": "Send application-owned values to the agent"
+      "text": "the signed-in user's name, selected record, timezone, or current screen",
+      "select": "the signed-in user's name, selected record, timezone, or current screen",
+      "caption": "What the app should send to the agent"
      },
      {
       "text": "connectAgentContext(() => ({",
       "select": "connectAgentContext(() => ({",
-      "caption": "Frontend only: nothing on the page for the Antigravity agent to read the context"
+      "caption": "The app sends the context; no code on the page lets the Antigravity agent read it",
+      "quickScroll": true,
+      "endAt": {
+       "text": "that injector takes precedence over the ambient one.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [

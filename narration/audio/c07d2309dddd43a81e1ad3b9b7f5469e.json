@@ -1,0 +1,11 @@
+{
+ "text": "So you switch to London time, ask about it, and the agent doesn't tell you. Please add the agent code that reads this context. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.206,
+ "file": "c07d2309dddd43a81e1ad3b9b7f5469e.mp3",
+ "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
