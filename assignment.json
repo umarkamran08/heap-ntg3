@@ -317,9 +317,7 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [],
-   "notes": [
-    "Note: needs CopilotKit Intelligence (threads license)."
-   ],
+   "notes": [],
    "block": null,
    "links": [
     {
@@ -346,7 +344,7 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: selectedThreadId is never defined; the list needs CopilotKit Intelligence.",
+    "Note: selectedThreadId is never defined.",
     "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
    ],
    "block": null,
