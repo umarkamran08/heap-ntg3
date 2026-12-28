@@ -1,920 +1,926 @@
 {
- "framework": "Google Antigravity",
- "ui": "angular",
- "repo": "heap-ntg3",
- "docBase": "https://docs.copilotkit.ai/angular/google-antigravity/",
- "versions": {
-  "@copilotkit/angular": "0.7.0",
-  "@copilotkit/runtime": "1.93.1",
-  "@copilotkit/core": "1.93.1"
- },
- "testedContext": {
-  "os": "Microsoft Windows 11 Pro",
-  "packageManager": "npm 11 (Node 26.7.0)"
- },
- "report": {
-  "style": "team",
-  "h1": "Google Antigravity",
-  "title": "Google Antigravity Angular testing",
-  "quickstartHeading": "Quickstart",
-  "quickstartHeader": null,
-  "clipsToUpload": false,
-  "guidesHeading": "Angular Guides",
-  "columns": [
-   "Page/Section",
-   "Results"
+  "framework": "Google Antigravity",
+  "ui": "angular",
+  "repo": "heap-ntg3",
+  "docBase": "https://docs.copilotkit.ai/angular/google-antigravity/",
+  "versions": {
+    "@copilotkit/angular": "0.7.0",
+    "@copilotkit/runtime": "1.93.1",
+    "@copilotkit/core": "1.93.1"
+  },
+  "testedContext": {
+    "os": "Microsoft Windows 11 Pro",
+    "packageManager": "npm 11 (Node 26.7.0)"
+  },
+  "report": {
+    "style": "team",
+    "h1": "Google Antigravity",
+    "title": "Google Antigravity Angular testing",
+    "quickstartHeading": "Quickstart",
+    "quickstartHeader": null,
+    "clipsToUpload": false,
+    "guidesHeading": "Angular Guides",
+    "columns": [
+      "Page/Section",
+      "Results"
+    ],
+    "resultColumn": 1
+  },
+  "sections": [
+    {
+      "label": "Chat",
+      "cells": [
+        "Sub section"
+      ]
+    },
+    {
+      "label": "Custom Look and Feel",
+      "cells": [
+        "Sub section"
+      ]
+    },
+    {
+      "label": "Threads",
+      "cells": [
+        "Sub section"
+      ]
+    },
+    {
+      "label": "Basics",
+      "cells": [
+        "Section"
+      ]
+    },
+    {
+      "label": "Generative UI",
+      "cells": [
+        "Section"
+      ]
+    },
+    {
+      "label": "Shared state",
+      "cells": [
+        "Sub section"
+      ]
+    },
+    {
+      "label": "Human-in-the-loop",
+      "cells": [
+        "Sub section"
+      ]
+    },
+    {
+      "label": "Interactivity",
+      "cells": [
+        "Section"
+      ]
+    },
+    {
+      "label": "Agent capabilities",
+      "cells": [
+        "Section"
+      ]
+    },
+    {
+      "label": "Debugging",
+      "cells": [
+        "Sub section"
+      ]
+    }
   ],
-  "resultColumn": 1
- },
- "sections": [
-  {
-   "label": "Chat",
-   "cells": [
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Custom Look and Feel",
-   "cells": [
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Threads",
-   "cells": [
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Basics",
-   "cells": [
-    "Section"
-   ]
-  },
-  {
-   "label": "Generative UI",
-   "cells": [
-    "Section"
-   ]
-  },
-  {
-   "label": "Shared state",
-   "cells": [
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Human-in-the-loop",
-   "cells": [
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Interactivity",
-   "cells": [
-    "Section"
-   ]
-  },
-  {
-   "label": "Agent capabilities",
-   "cells": [
-    "Section"
-   ]
-  },
-  {
-   "label": "Debugging",
-   "cells": [
-    "Sub section"
-   ]
-  }
- ],
- "pages": [
-  {
-   "id": "quickstart",
-   "label": "Angular",
-   "kind": "quickstart",
-   "group": null,
-   "child": false,
-   "docPath": "",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    1
-   ],
-   "notes": [
-    "Issue: backend snippet is a fragment; no runtime server or start step for Angular."
-   ],
-   "block": null,
-   "links": [
+  "pages": [
     {
-     "text": "Not Working",
-     "clip": "ANTIGRAVITY-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/101260e3c4224510b8cf27c3b8f5cde9",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "app = create_antigravity_app(AGENT_REGISTRY)",
-      "select": "app = create_antigravity_app(AGENT_REGISTRY)"
-     },
-     {
-      "text": "AGENT_REGISTRY = build_registry()",
-      "caption": "build_registry is never defined; no Angular runtime server either",
-      "select": "AGENT_REGISTRY = build_registry()",
-      "quickScroll": true
-     }
-    ],
-    "note": [
-     "page says connect the antigravity backend then run backend runtime and angular app and chat works",
-     "backend snippet is a fragment,no imports no constants and build_registry is never defined",
-     "no node runtime server or start command for angular",
-     "runtime guide just loops back to the quickstart"
-    ]
-   }
-  },
-  {
-   "id": "prebuilt-components",
-   "label": "Prebuilt Components",
-   "kind": "guide",
-   "group": "Chat",
-   "child": true,
-   "docPath": "prebuilt-components",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [
-    "Note: the popup and sidebar launchers overlap, so clicking the popup launcher opens the sidebar; mount one at a time."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Prebuilt Components - Angular",
-     "clip": "ANTIGRAVITY-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/9e18bd4c3de34d6192fab40d14cf3d64",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "multimodal-attachments",
-   "label": "Multimodal Attachments",
-   "kind": "guide",
-   "group": "Chat",
-   "child": true,
-   "docPath": "multimodal-attachments",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Multimodal Attachments - Angular",
-     "clip": "ANTIGRAVITY-angular-03-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/9747d90ef85640a184a9426ae66a0ee6",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "voice",
-   "label": "Voice",
-   "kind": "guide",
-   "group": "Chat",
-   "child": true,
-   "docPath": "voice",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Voice - JS",
-     "clip": "ANTIGRAVITY-angular-04-Voice",
-     "loom": "https://www.loom.com/share/7e8dda775bd94777aac734f9d790cc4a",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "clf-css",
-   "label": "CSS Customization",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": true,
-   "docPath": "custom-look-and-feel/css",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [
-    "Note: the user message bubble stays grey, only the row behind it turns blue."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "CSS Customization - Angular",
-     "clip": "ANTIGRAVITY-angular-05-ClfCss",
-     "loom": "https://www.loom.com/share/37e55a3adde54378bd4b950ac4fe22ec",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "clf-slots",
-   "label": "Slots (Subcomponents)",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": true,
-   "docPath": "custom-look-and-feel/slots",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Slots (Subcomponents) - Angular",
-     "clip": "ANTIGRAVITY-angular-06-ClfSlots",
-     "loom": "https://www.loom.com/share/e59b593f6da5454bb5bba092909ed223",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "clf-headless-ui",
-   "label": "Headless UI",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": true,
-   "docPath": "custom-look-and-feel/headless-ui",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [
-    "Working"
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Headless UI - JS",
-     "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/793ce644ab9542b0871ad099f1594fed",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "threads-drawer",
-   "label": "Threads Drawer",
-   "kind": "guide",
-   "group": "Threads",
-   "child": true,
-   "docPath": "prebuilt-components/copilot-threads-drawer",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Threads Drawer - JS",
-     "clip": "ANTIGRAVITY-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/c27f424ada244f909e235d40ba299e71",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "headless-threads",
-   "label": "Headless Threads",
-   "kind": "guide",
-   "group": "Threads",
-   "child": true,
-   "docPath": "headless-threads",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [
-    "Note: selectedThreadId is never defined.",
-    "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Headless Threads - JS",
-     "clip": "ANTIGRAVITY-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/f92b65de850248d890c6b2a4da428922",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "frontend-tools",
-   "label": "Frontend Tools",
-   "kind": "guide",
-   "group": "Basics",
-   "child": false,
-   "docPath": "frontend-tools",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Frontend Tools - Angular",
-     "clip": "ANTIGRAVITY-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/3df7def5abc2407e830c5124a1a3142e",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "gen-ui-tool-based",
-   "label": "Components as Tools",
-   "kind": "guide",
-   "group": "Generative UI",
-   "child": true,
-   "docPath": "generative-ui/tool-based",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "Components as Tools - Angular",
-     "clip": "ANTIGRAVITY-angular-11-GenUiToolBased",
-     "loom": "https://www.loom.com/share/93af238ebf444c2088ceff93964d39eb",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "gen-ui-tool-rendering",
-   "label": "Tool Call Rendering",
-   "kind": "guide",
-   "group": "Generative UI",
-   "child": true,
-   "docPath": "generative-ui/tool-rendering",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    5
-   ],
-   "notes": [
-    "Issue: tool fetches /api/weather, never provided; the card shows index.html, no weather."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-12-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/6866e6dfd8144874abe2f44752ad4f95",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-12-GenUiToolRendering.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
-      "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
-     },
-     {
-      "text": "then the city and the tool result.",
-      "select": "then the city and the tool result.",
-      "caption": "The promise; without that endpoint there is no weather to show"
-     }
-    ],
-    "note": [
-     "page says ask for weather in paris and the card shows loading then the city and the tool result",
-     "card does render but the result line is a whole html page,the angular index.html",
-     "handler fetches /api/weather?city= but the page never gives that endpoint or says where it comes from",
-     "so the tool never returns weather, u have to write your own weather api to make it work"
-    ]
-   }
-  },
-  {
-   "id": "a2ui",
-   "label": "A2UI",
-   "kind": "guide",
-   "group": "Generative UI",
-   "child": true,
-   "docPath": "generative-ui/a2ui",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "A2UI - JS",
-     "clip": "ANTIGRAVITY-angular-13-A2ui",
-     "loom": "https://www.loom.com/share/3ca04933aaa6456180f2d8cae9d86d34",
-     "filmed": "2026-12-22"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "mcp-apps",
-   "label": "MCP Apps",
-   "kind": "guide",
-   "group": "Generative UI",
-   "child": true,
-   "docPath": "generative-ui/mcp-apps",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
-    {
-     "text": "MCP Apps - JS",
-     "clip": "ANTIGRAVITY-angular-14-McpApps",
-     "loom": "https://www.loom.com/share/3a6a7cce4a264f108f78ff0399bac872",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "open-generative-ui",
-   "label": "Open Generative UI",
-   "kind": "guide",
-   "group": "Generative UI",
-   "child": true,
-   "docPath": "generative-ui/open-generative-ui",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    8
-   ],
-   "notes": [
-    "Issue: the runtime openGenerativeUI flag is never shown, so no sandboxed UI renders."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/303da8d80bf54c9f8f1c66b60b7c25b1",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-15-OpenGenerativeUi.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat",
-      "select": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat"
-     },
-     {
-      "text": "openGenerativeUI: {",
-      "select": "openGenerativeUI: {",
-      "caption": "Only the frontend config is shown; the runtime openGenerativeUI flag that turns it on is never shown"
-     }
-    ],
-    "note": [
-     "page says add openGenerativeUI and the agent streams sandboxed ui into the chat",
-     "asked for 3 filter buttons,agent says it generated the ui above but no sandbox iframe ever shows,just text",
-     "page only shows the frontend config",
-     "the runtime openGenerativeUI flag that actually turns it on is never shown so nothing sandboxed renders"
-    ]
-   }
-  },
-  {
-   "id": "shared-state",
-   "label": "Shared State",
-   "kind": "guide",
-   "group": "Shared state",
-   "child": true,
-   "docPath": "shared-state",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    9
-   ],
-   "notes": [
-    "Issue: frontend only, nothing on the page for the Antigravity agent to read the state."
-   ],
-   "block": null,
-   "links": [
-    {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-16-SharedState",
-     "loom": "https://www.loom.com/share/2a8ee63ed13e4d5590915487d8f2643b",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-16-SharedState.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "then ask the agent for the current priority. It answers \"high\".",
-      "select": "It answers \"high\".",
-      "caption": "What the page promises"
-     },
-     {
-      "text": "agent.setState({ ...current, priority });",
-      "select": "agent.setState({ ...current, priority });",
-      "caption": "The app sets the state; no code on the page lets the Antigravity agent read it",
-      "quickScroll": true,
-      "endAt": {
-       "text": "It answers \"high\".",
-       "pointBelow": true
+      "id": "quickstart",
+      "label": "Angular",
+      "kind": "quickstart",
+      "group": null,
+      "child": false,
+      "docPath": "",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        1
+      ],
+      "notes": [
+        "Issue: backend snippet is a fragment; no runtime server or start step for Angular."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Not Working",
+          "clip": "ANTIGRAVITY-angular-01-Quickstart",
+          "loom": "https://www.loom.com/share/101260e3c4224510b8cf27c3b8f5cde9",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-01-Quickstart.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "app = create_antigravity_app(AGENT_REGISTRY)",
+            "select": "app = create_antigravity_app(AGENT_REGISTRY)"
+          },
+          {
+            "text": "AGENT_REGISTRY = build_registry()",
+            "caption": "build_registry is never defined; no Angular runtime server either",
+            "select": "AGENT_REGISTRY = build_registry()",
+            "quickScroll": true
+          }
+        ],
+        "note": [
+          "page says connect the antigravity backend then run backend runtime and angular app and chat works",
+          "backend snippet is a fragment,no imports no constants and build_registry is never defined",
+          "no node runtime server or start command for angular",
+          "runtime guide just loops back to the quickstart"
+        ]
       }
-     }
-    ],
-    "note": [
-     "page says click mark high priority then ask the agent and it answers high",
-     "panel shows priority high but the agent never gave that answer",
-     "page shows no backend at all,never says how the antigravity agent gets the state",
-     "antigravity reads state only with experimental_app_state true plus a get_shared_state prompt,not shown here"
-    ]
-   }
-  },
-  {
-   "id": "agent-readonly",
-   "label": "Agent Read-Only Context",
-   "kind": "guide",
-   "group": "Shared state",
-   "child": true,
-   "docPath": "shared-state/agent-readonly",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    10
-   ],
-   "notes": [
-    "Issue: frontend only, nothing on the page for the Antigravity agent to read the context."
-   ],
-   "block": null,
-   "links": [
+    },
     {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
-     "loom": "https://www.loom.com/share/ab14d0e76eb34cba8adc796bd722f13a",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-17-AgentReadonly.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "the signed-in user's name, selected record, timezone, or current screen",
-      "select": "the signed-in user's name, selected record, timezone, or current screen",
-      "caption": "What the app should send to the agent"
-     },
-     {
-      "text": "connectAgentContext(() => ({",
-      "select": "connectAgentContext(() => ({",
-      "caption": "The app sends the context; no code on the page lets the Antigravity agent read it",
-      "quickScroll": true,
-      "endAt": {
-       "text": "that injector takes precedence over the ambient one.",
-       "pointBelow": true
+      "id": "prebuilt-components",
+      "label": "Prebuilt Components",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "prebuilt-components",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [
+        "Note: the popup and sidebar launchers overlap, so clicking the popup launcher opens the sidebar; mount one at a time."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Prebuilt Components - Angular",
+          "clip": "ANTIGRAVITY-angular-02-PrebuiltComponents",
+          "loom": "https://www.loom.com/share/9e18bd4c3de34d6192fab40d14cf3d64",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
       }
-     }
-    ],
-    "note": [
-     "page says connectAgentContext sends app values like name and timezone to the agent",
-     "clicked use london time and asked,the agent never answered with those values",
-     "page shows no backend at all",
-     "antigravity reads context only with experimental_app_context true plus a get_app_context instruction,not shown here"
-    ]
-   }
-  },
-  {
-   "id": "human-in-the-loop",
-   "label": "HITL Overview",
-   "kind": "guide",
-   "group": "Human-in-the-loop",
-   "child": true,
-   "docPath": "human-in-the-loop",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
+    },
     {
-     "text": "HITL Overview - Angular",
-     "clip": "ANTIGRAVITY-angular-18-HitlOverview",
-     "loom": "https://www.loom.com/share/02bf750d43a842fb95867433e072b103",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "use-interrupt",
-   "label": "Pausing the Agent for Input",
-   "kind": "guide",
-   "group": "Human-in-the-loop",
-   "child": true,
-   "docPath": "human-in-the-loop/useInterrupt",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    11
-   ],
-   "notes": [
-    "Issue: no Antigravity backend that pauses is shown, so injectInterrupt never fires."
-   ],
-   "block": null,
-   "links": [
+      "id": "multimodal-attachments",
+      "label": "Multimodal Attachments",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "multimodal-attachments",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Multimodal Attachments - Angular",
+          "clip": "ANTIGRAVITY-angular-03-MultimodalAttachments",
+          "loom": "https://www.loom.com/share/9747d90ef85640a184a9426ae66a0ee6",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
-     "loom": "https://www.loom.com/share/7cf09290330e402a8095c704c2f9f952",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "No Antigravity agent that pauses is shown"
-     }
-    ],
-    "note": [
-     "page says when the backend agent pauses injectInterrupt gives u the pending decision",
-     "no antigravity backend that pauses is shown or linked anywhere",
-     "default agent never pauses so this never fires"
-    ]
-   }
-  },
-  {
-   "id": "headless-interrupts",
-   "label": "Headless Interrupts",
-   "kind": "guide",
-   "group": "Human-in-the-loop",
-   "child": true,
-   "docPath": "human-in-the-loop/headless",
-   "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    12
-   ],
-   "notes": [
-    "Issue: the page shows no Antigravity backend that emits the interrupt; a reader has to write one."
-   ],
-   "block": null,
-   "links": [
+      "id": "voice",
+      "label": "Voice",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "voice",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Voice - JS",
+          "clip": "ANTIGRAVITY-angular-04-Voice",
+          "loom": "https://www.loom.com/share/7e8dda775bd94777aac734f9d790cc4a",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "Issue",
-     "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/db354721aa5447a8a430565e2cdfa478",
-     "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
-      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
-     },
-     {
-      "text": "injectAgentStore(\"ticketing\")",
-      "caption": "No ticketing agent and no Antigravity backend that interrupts",
-      "select": "injectAgentStore(\"ticketing\")"
-     }
-    ],
-    "note": [
-     "page says when the backend emits an interrupt the agent store holds the pending decision",
-     "no antigravity backend that emits an interrupt is shown or linked",
-     "u have to write ur own interrupt agent before any of this can work"
-    ]
-   }
-  },
-  {
-   "id": "webmcp",
-   "label": "WebMCP",
-   "kind": "guide",
-   "group": "Interactivity",
-   "child": false,
-   "docPath": "webmcp",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
+      "id": "clf-css",
+      "label": "CSS Customization",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/css",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [
+        "Note: the user message bubble stays grey, only the row behind it turns blue."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "CSS Customization - Angular",
+          "clip": "ANTIGRAVITY-angular-05-ClfCss",
+          "loom": "https://www.loom.com/share/37e55a3adde54378bd4b950ac4fe22ec",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "WebMCP - Angular",
-     "clip": "ANTIGRAVITY-angular-21-WebMcp",
-     "loom": "https://www.loom.com/share/59823bdc9fbb4fae9760363f0bc6dc6c",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "multi-agent-subagents",
-   "label": "Sub-agents",
-   "kind": "guide",
-   "group": "Agent capabilities",
-   "child": false,
-   "docPath": "multi-agent/subagents",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
+      "id": "clf-slots",
+      "label": "Slots (Subcomponents)",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/slots",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Slots (Subcomponents) - Angular",
+          "clip": "ANTIGRAVITY-angular-06-ClfSlots",
+          "loom": "https://www.loom.com/share/e59b593f6da5454bb5bba092909ed223",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "Sub-agents - JS",
-     "clip": "ANTIGRAVITY-angular-22-SubAgents",
-     "loom": "https://www.loom.com/share/0def5e1318f04d8aa61edef841384e37",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   }
-  },
-  {
-   "id": "auth",
-   "label": "Authentication",
-   "kind": "guide",
-   "group": null,
-   "child": false,
-   "docPath": "auth",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
+      "id": "clf-headless-ui",
+      "label": "Headless UI",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/headless-ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [
+        "Working"
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Headless UI - JS",
+          "clip": "ANTIGRAVITY-angular-07-ClfHeadlessUi",
+          "loom": "https://www.loom.com/share/793ce644ab9542b0871ad099f1594fed",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "Authentication - Angular",
-     "clip": "ANTIGRAVITY-angular-23-Auth",
-     "loom": "https://www.loom.com/share/85aa39f6f6ad432f98d4a59b768f8790",
-     "narration": null,
-     "filmed": "2026-11-23"
-    }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
-  },
-  {
-   "id": "inspector",
-   "label": "Inspector",
-   "kind": "guide",
-   "group": "Debugging",
-   "child": true,
-   "docPath": "inspector",
-   "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
-   "block": null,
-   "links": [
+      "id": "threads-drawer",
+      "label": "Threads Drawer",
+      "kind": "guide",
+      "group": "Threads",
+      "child": true,
+      "docPath": "prebuilt-components/copilot-threads-drawer",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Threads Drawer - JS",
+          "clip": "ANTIGRAVITY-angular-08-ThreadsDrawer",
+          "loom": "https://www.loom.com/share/c27f424ada244f909e235d40ba299e71",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
     {
-     "text": "Inspector - Angular",
-     "clip": "ANTIGRAVITY-angular-24-Inspector",
-     "loom": "https://www.loom.com/share/cea30eab82ae4d96911cda6f54b52619",
-     "narration": null,
-     "filmed": "2026-11-23"
+      "id": "headless-threads",
+      "label": "Headless Threads",
+      "kind": "guide",
+      "group": "Threads",
+      "child": true,
+      "docPath": "headless-threads",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [
+        "Note: selectedThreadId is never defined.",
+        "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Headless Threads - JS",
+          "clip": "ANTIGRAVITY-angular-09-HeadlessThreads",
+          "loom": "https://www.loom.com/share/f92b65de850248d890c6b2a4da428922",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "frontend-tools",
+      "label": "Frontend Tools",
+      "kind": "guide",
+      "group": "Basics",
+      "child": false,
+      "docPath": "frontend-tools",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Frontend Tools - Angular",
+          "clip": "ANTIGRAVITY-angular-10-FrontendTools",
+          "loom": "https://www.loom.com/share/3df7def5abc2407e830c5124a1a3142e",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "gen-ui-tool-based",
+      "label": "Components as Tools",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/tool-based",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Components as Tools - Angular",
+          "clip": "ANTIGRAVITY-angular-11-GenUiToolBased",
+          "loom": "https://www.loom.com/share/93af238ebf444c2088ceff93964d39eb",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "gen-ui-tool-rendering",
+      "label": "Tool Call Rendering",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/tool-rendering",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        5
+      ],
+      "notes": [
+        "Issue: tool fetches /api/weather, never provided; the card shows index.html, no weather."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-12-GenUiToolRendering",
+          "loom": "https://www.loom.com/share/6866e6dfd8144874abe2f44752ad4f95",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-12-GenUiToolRendering.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
+            "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
+          },
+          {
+            "text": "then the city and the tool result.",
+            "select": "then the city and the tool result.",
+            "caption": "The promise; without that endpoint there is no weather to show"
+          }
+        ],
+        "note": [
+          "page says ask for weather in paris and the card shows loading then the city and the tool result",
+          "card does render but the result line is a whole html page,the angular index.html",
+          "handler fetches /api/weather?city= but the page never gives that endpoint or says where it comes from",
+          "so the tool never returns weather, u have to write your own weather api to make it work"
+        ]
+      }
+    },
+    {
+      "id": "a2ui",
+      "label": "A2UI",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/a2ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "A2UI - JS",
+          "clip": "ANTIGRAVITY-angular-13-A2ui",
+          "loom": "https://www.loom.com/share/3ca04933aaa6456180f2d8cae9d86d34",
+          "filmed": "2026-12-22"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "unpredictable": [
+        {
+          "date": "2026-12-28",
+          "result": "CI 52173113008 and CI 52297140544: a flight card rendered, but the agent said no custom catalog was provided and used standard components. @copilotkit/angular 0.7.0 both runs. The 2026-12-22 video is kept."
+        }
+      ]
+    },
+    {
+      "id": "mcp-apps",
+      "label": "MCP Apps",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/mcp-apps",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "MCP Apps - JS",
+          "clip": "ANTIGRAVITY-angular-14-McpApps",
+          "loom": "https://www.loom.com/share/3a6a7cce4a264f108f78ff0399bac872",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "open-generative-ui",
+      "label": "Open Generative UI",
+      "kind": "guide",
+      "group": "Generative UI",
+      "child": true,
+      "docPath": "generative-ui/open-generative-ui",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        8
+      ],
+      "notes": [
+        "Issue: the runtime openGenerativeUI flag is never shown, so no sandboxed UI renders."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-15-OpenGenerativeUi",
+          "loom": "https://www.loom.com/share/303da8d80bf54c9f8f1c66b60b7c25b1",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-15-OpenGenerativeUi.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat",
+            "select": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat"
+          },
+          {
+            "text": "openGenerativeUI: {",
+            "select": "openGenerativeUI: {",
+            "caption": "Only the frontend config is shown; the runtime openGenerativeUI flag that turns it on is never shown"
+          }
+        ],
+        "note": [
+          "page says add openGenerativeUI and the agent streams sandboxed ui into the chat",
+          "asked for 3 filter buttons,agent says it generated the ui above but no sandbox iframe ever shows,just text",
+          "page only shows the frontend config",
+          "the runtime openGenerativeUI flag that actually turns it on is never shown so nothing sandboxed renders"
+        ]
+      }
+    },
+    {
+      "id": "shared-state",
+      "label": "Shared State",
+      "kind": "guide",
+      "group": "Shared state",
+      "child": true,
+      "docPath": "shared-state",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        9
+      ],
+      "notes": [
+        "Issue: frontend only, nothing on the page for the Antigravity agent to read the state."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-16-SharedState",
+          "loom": "https://www.loom.com/share/2a8ee63ed13e4d5590915487d8f2643b",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-16-SharedState.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "then ask the agent for the current priority. It answers \"high\".",
+            "select": "It answers \"high\".",
+            "caption": "What the page promises"
+          },
+          {
+            "text": "agent.setState({ ...current, priority });",
+            "select": "agent.setState({ ...current, priority });",
+            "caption": "The app sets the state; no code on the page lets the Antigravity agent read it",
+            "quickScroll": true,
+            "endAt": {
+              "text": "It answers \"high\".",
+              "pointBelow": true
+            }
+          }
+        ],
+        "note": [
+          "page says click mark high priority then ask the agent and it answers high",
+          "panel shows priority high but the agent never gave that answer",
+          "page shows no backend at all,never says how the antigravity agent gets the state",
+          "antigravity reads state only with experimental_app_state true plus a get_shared_state prompt,not shown here"
+        ]
+      }
+    },
+    {
+      "id": "agent-readonly",
+      "label": "Agent Read-Only Context",
+      "kind": "guide",
+      "group": "Shared state",
+      "child": true,
+      "docPath": "shared-state/agent-readonly",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        10
+      ],
+      "notes": [
+        "Issue: frontend only, nothing on the page for the Antigravity agent to read the context."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-17-AgentReadonly",
+          "loom": "https://www.loom.com/share/ab14d0e76eb34cba8adc796bd722f13a",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-17-AgentReadonly.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "the signed-in user's name, selected record, timezone, or current screen",
+            "select": "the signed-in user's name, selected record, timezone, or current screen",
+            "caption": "What the app should send to the agent"
+          },
+          {
+            "text": "connectAgentContext(() => ({",
+            "select": "connectAgentContext(() => ({",
+            "caption": "The app sends the context; no code on the page lets the Antigravity agent read it",
+            "quickScroll": true,
+            "endAt": {
+              "text": "that injector takes precedence over the ambient one.",
+              "pointBelow": true
+            }
+          }
+        ],
+        "note": [
+          "page says connectAgentContext sends app values like name and timezone to the agent",
+          "clicked use london time and asked,the agent never answered with those values",
+          "page shows no backend at all",
+          "antigravity reads context only with experimental_app_context true plus a get_app_context instruction,not shown here"
+        ]
+      }
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "HITL Overview",
+      "kind": "guide",
+      "group": "Human-in-the-loop",
+      "child": true,
+      "docPath": "human-in-the-loop",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "HITL Overview - Angular",
+          "clip": "ANTIGRAVITY-angular-18-HitlOverview",
+          "loom": "https://www.loom.com/share/02bf750d43a842fb95867433e072b103",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "use-interrupt",
+      "label": "Pausing the Agent for Input",
+      "kind": "guide",
+      "group": "Human-in-the-loop",
+      "child": true,
+      "docPath": "human-in-the-loop/useInterrupt",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        11
+      ],
+      "notes": [
+        "Issue: no Antigravity backend that pauses is shown, so injectInterrupt never fires."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-19-UseInterrupt",
+          "loom": "https://www.loom.com/share/7cf09290330e402a8095c704c2f9f952",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-19-UseInterrupt.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "injectInterrupt<ReviewRequest>(\"default\")",
+            "caption": "No Antigravity agent that pauses is shown"
+          }
+        ],
+        "note": [
+          "page says when the backend agent pauses injectInterrupt gives u the pending decision",
+          "no antigravity backend that pauses is shown or linked anywhere",
+          "default agent never pauses so this never fires"
+        ]
+      }
+    },
+    {
+      "id": "headless-interrupts",
+      "label": "Headless Interrupts",
+      "kind": "guide",
+      "group": "Human-in-the-loop",
+      "child": true,
+      "docPath": "human-in-the-loop/headless",
+      "reachable": "sidebar",
+      "status": "❌",
+      "findings": [
+        12
+      ],
+      "notes": [
+        "Issue: the page shows no Antigravity backend that emits the interrupt; a reader has to write one."
+      ],
+      "block": null,
+      "links": [
+        {
+          "text": "Issue",
+          "clip": "ANTIGRAVITY-angular-20-HeadlessInterrupts",
+          "loom": "https://www.loom.com/share/db354721aa5447a8a430565e2cdfa478",
+          "narration": "narration/scripts/ANTIGRAVITY-angular-20-HeadlessInterrupts.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+            "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+          },
+          {
+            "text": "injectAgentStore(\"ticketing\")",
+            "caption": "No ticketing agent and no Antigravity backend that interrupts",
+            "select": "injectAgentStore(\"ticketing\")"
+          }
+        ],
+        "note": [
+          "page says when the backend emits an interrupt the agent store holds the pending decision",
+          "no antigravity backend that emits an interrupt is shown or linked",
+          "u have to write ur own interrupt agent before any of this can work"
+        ]
+      }
+    },
+    {
+      "id": "webmcp",
+      "label": "WebMCP",
+      "kind": "guide",
+      "group": "Interactivity",
+      "child": false,
+      "docPath": "webmcp",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "WebMCP - Angular",
+          "clip": "ANTIGRAVITY-angular-21-WebMcp",
+          "loom": "https://www.loom.com/share/59823bdc9fbb4fae9760363f0bc6dc6c",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "multi-agent-subagents",
+      "label": "Sub-agents",
+      "kind": "guide",
+      "group": "Agent capabilities",
+      "child": false,
+      "docPath": "multi-agent/subagents",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Sub-agents - JS",
+          "clip": "ANTIGRAVITY-angular-22-SubAgents",
+          "loom": "https://www.loom.com/share/0def5e1318f04d8aa61edef841384e37",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      }
+    },
+    {
+      "id": "auth",
+      "label": "Authentication",
+      "kind": "guide",
+      "group": null,
+      "child": false,
+      "docPath": "auth",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Authentication - Angular",
+          "clip": "ANTIGRAVITY-angular-23-Auth",
+          "loom": "https://www.loom.com/share/85aa39f6f6ad432f98d4a59b768f8790",
+          "narration": null,
+          "filmed": "2026-11-23"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
+    },
+    {
+      "id": "inspector",
+      "label": "Inspector",
+      "kind": "guide",
+      "group": "Debugging",
+      "child": true,
+      "docPath": "inspector",
+      "reachable": "sidebar",
+      "status": "✅",
+      "findings": [],
+      "notes": [],
+      "block": null,
+      "links": [
+        {
+          "text": "Inspector - Angular",
+          "clip": "ANTIGRAVITY-angular-24-Inspector",
+          "loom": "https://www.loom.com/share/cea30eab82ae4d96911cda6f54b52619",
+          "narration": null,
+          "filmed": "2026-11-23"
+        }
+      ],
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
     }
-   ],
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
-  }
- ],
- "quickstartBlocked": "the backend snippet is a fragment and no runtime server or start step is given for Angular"
+  ],
+  "quickstartBlocked": "the backend snippet is a fragment and no runtime server or start step is given for Angular"
 }
