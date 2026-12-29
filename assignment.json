@@ -496,6 +496,10 @@
     {
      "date": "2026-12-28",
      "result": "CI 52173113008 and CI 52297140544: a flight card rendered, but the agent said no custom catalog was provided and used standard components. @copilotkit/angular 0.7.0 both runs. The 2026-12-22 video is kept."
+    },
+    {
+     "date": "2026-12-29",
+     "result": "CI 52476380918: the agent again said no custom catalog was provided and used standard components. Third run in a row (after 2 on 2026-12-28). @copilotkit/angular 0.7.0. The 2026-12-22 video is kept."
     }
    ]
   },
